@@ -8,7 +8,7 @@
   <meta property="og:title" content="جاليري نونا | Gallery Nona" />
   <meta property="og:description" content="قطع هاند ميد وتطريز مخصص منفذة يدوياً بكل حب وتفاصيل دقيقة." />
   <meta property="og:type" content="website" />
-  <link id="site-favicon" rel="icon" type="image/jpeg" href="images/logo.jpg" />
+  <link id="site-favicon" rel="icon" type="image/jpeg" href="images/IMG-20261225-WA0258.jpg" />
 
   <!-- Google Fonts: Amiri (headings) & Tajawal (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1255,7 +1255,7 @@
     <div class="container header-inner">
       <a href="#top" class="brand-link" aria-label="جاليري نونا - الصفحة الرئيسية">
         <div class="header-logo-wrap" id="headerLogoWrap">
-          <img id="headerLogoImg" src="images/logo.jpg" alt="شعار جاليري نونا" />
+          <img id="headerLogoImg" src="images/IMG-20261225-WA0258.jpg" alt="شعار جاليري نونا" />
         </div>
         <div class="brand-text">
           <span class="brand-title">جاليري نونا | Gallery Nona</span>
@@ -1289,7 +1289,7 @@
 
         <div class="hero-logo-outer">
           <div class="hero-logo-inner" id="heroLogoWrap">
-            <img id="heroLogoImg" src="images/logo.jpg" alt="لوجو جاليري نونا Gallery Nona" />
+            <img id="heroLogoImg" src="images/IMG-20261225-WA0258.jpg" alt="لوجو جاليري نونا Gallery Nona" />
           </div>
         </div>
 
@@ -1322,7 +1322,7 @@
         <div class="stats-grid">
           <div class="stat-card">
             <div class="stat-icon" aria-hidden="true">🧵</div>
-            <div class="stat-number">+79</div>
+            <div class="stat-number">+138</div>
             <div class="stat-label">عمل منفذ يدوياً</div>
           </div>
           <div class="stat-card">
@@ -1458,11 +1458,11 @@
     const SITE_CONFIG = {
       whatsappNumber: '201103299836',
       facebookUrl: 'https://www.facebook.com/share/1GKpAvmwSw/',
-      logoPath: 'images/logo.jpg'
+      logoPath: 'images/IMG-20261225-WA0258.jpg'
     };
 
     // =========================================================
-    // الأقسام الخمسة المعتمدة (إجمالي 79 قطعة)
+    // الأقسام الخمسة المعتمدة (إجمالي 138 قطعة)
     // =========================================================
     const CATEGORIES = [
       { id: 'all',            label: 'الكل',                           icon: '✦',  badgeClass: '' },
@@ -1479,98 +1479,157 @@
     }, {});
 
     // =========================================================
-    // مصفوفة المنتجات (79 عنصر جاهز لربط أسماء الصور الفعلية)
+    // مصفوفة المنتجات (138 قطعة مرتبطة بأسماء الصور الفعلية)
     // بعد رفع الصور داخل الريبو أو مجلد images/ سيتم استبدال image بالاسم الفعلي
     // =========================================================
     const products = [
-      // 1) مناديل كتب الكتاب (17 قطعة)
-      { id: 1,  category: 'katb-ketab', title: 'منديل كتب كتاب تطريز كلاسيكي #1',  desc: 'منديل كتب كتاب بتطريز يدوي أنيق مع إمكانية إضافة الأسماء والتاريخ.',  image: 'images/katb-ketab-01.jpg' },
-      { id: 2,  category: 'katb-ketab', title: 'منديل كتب كتاب تطريز ورود #2',     desc: 'تصميم رقيق بتفاصيل زهور مطرزة يدوياً وتنسيق ألوان هادئ.',           image: 'images/katb-ketab-02.jpg' },
-      { id: 3,  category: 'katb-ketab', title: 'منديل كتب كتاب دانتيل ناعم #3',    desc: 'لمسة دانتيل راقية مع تطريز أسماء العروسين بخيوط حريرية.',           image: 'images/katb-ketab-03.jpg' },
-      { id: 4,  category: 'katb-ketab', title: 'منديل كتب كتاب إطار ذهبي #4',      desc: 'تطريز فاخر بدرجات الذهبي والكريمي يناسب أجواء كتب الكتاب المميزة.',  image: 'images/katb-ketab-04.jpg' },
-      { id: 5,  category: 'katb-ketab', title: 'منديل كتب كتاب مخصص بالأسماء #5',  desc: 'تنفيذ خاص حسب الطلب بتصميم خط عربي متقن وتفاصيل دقيقة.',           image: 'images/katb-ketab-05.jpg' },
-      { id: 6,  category: 'katb-ketab', title: 'منديل كتب كتاب باستيل هادئ #6',    desc: 'درجات الباستيل الناعمة مع غرز تطريز متقنة وحواف أنيقة.',            image: 'images/katb-ketab-06.jpg' },
-      { id: 7,  category: 'katb-ketab', title: 'منديل كتب كتاب إكليل زهور #7',     desc: 'إكليل ورد مطرز يدوياً يحيط بأسماء العروسين وتاريخ اليوم.',          image: 'images/katb-ketab-07.jpg' },
-      { id: 8,  category: 'katb-ketab', title: 'منديل كتب كتاب فينتاج رقيق #8',    desc: 'ستايل فينتاج ناعم مناسب للتصوير التذكاري ويحتفظ برونقه دائماً.',    image: 'images/katb-ketab-08.jpg' },
-      { id: 9,  category: 'katb-ketab', title: 'منديل كتب كتاب خيوط لؤلؤي #9',     desc: 'تفاصيل مطرزة بلمسة لؤلؤية تضيف فخامة وأناقة للمنديل.',              image: 'images/katb-ketab-09.jpg' },
-      { id: 10, category: 'katb-ketab', title: 'منديل كتب كتاب تطريز بسيط #10',    desc: 'تصميم مينيمال أنيق لعشاق البساطة والرقي في التفاصيل.',              image: 'images/katb-ketab-10.jpg' },
-      { id: 11, category: 'katb-ketab', title: 'منديل كتب كتاب بورد بارز #11',     desc: 'ورود مطرزة بشكل بارز يمنح القطعة عمقاً جمالياً مميزاً.',           image: 'images/katb-ketab-11.jpg' },
-      { id: 12, category: 'katb-ketab', title: 'منديل كتب كتاب خط عربي #12',       desc: 'تطريز دقيق للأسماء بالخط العربي الأصيل مع زخرفة جانبية ناعمة.',     image: 'images/katb-ketab-12.jpg' },
-      { id: 13, category: 'katb-ketab', title: 'منديل كتب كتاب أبيض وكافيه #13',   desc: 'تناغم لوني دافئ بين الأبيض والكافيه والذهبي لإطلالة راقية.',        image: 'images/katb-ketab-13.jpg' },
-      { id: 14, category: 'katb-ketab', title: 'منديل كتب كتاب وردي هادئ #14',     desc: 'لمسات وردي باستيل متناغمة مع حواف دانتيل فاخرة.',                   image: 'images/katb-ketab-14.jpg' },
-      { id: 15, category: 'katb-ketab', title: 'منديل كتب كتاب تذكاري خاص #15',    desc: 'قطعة تذكارية منفذة يدوياً لتوثيق أجمل يوم بتفاصيل لا تُنسى.',       image: 'images/katb-ketab-15.jpg' },
-      { id: 16, category: 'katb-ketab', title: 'منديل كتب كتاب أوراق شجر #16',     desc: 'زخرفة أغصان وأوراق شجر ناعمة تضفي طابعاً طبيعياً دافئاً.',         image: 'images/katb-ketab-16.jpg' },
-      { id: 17, category: 'katb-ketab', title: 'منديل كتب كتاب تصميم ملكي #17',    desc: 'تطريز متكامل بغرز دقيقة يليق بذكريات كتب الكتاب الراقية.',          image: 'images/katb-ketab-17.jpg' },
+      // 1) مناديل كتب الكتاب (40 صورة)
+      { id: 1, category: 'katb-ketab', title: 'منديل كتب كتاب محمد ونورا', desc: 'منديل كتب كتاب فاخر بتطريز ورود بارزة وحواف دانتيل أنيقة.', image: 'images/IMG-20261225-WA0120.jpg' },
+      { id: 2, category: 'katb-ketab', title: 'منديل كتب كتاب وبرواز محمد وسهيلة', desc: 'طقم كتب كتاب متناسق يجمع بين المنديل والبرواز بتصميم ذهبي رقيق.', image: 'images/IMG-20261225-WA0125.jpg' },
+      { id: 3, category: 'katb-ketab', title: 'منديل كتب كتاب محمد وسهيلة', desc: 'تطريز غصن أوراق ذهبي ناعم مع رسم عروسين وتاريخ المناسبة.', image: 'images/IMG-20261225-WA0126.jpg' },
+      { id: 4, category: 'katb-ketab', title: 'منديل كتب كتاب حازم وحفصة', desc: 'تصميم كلاسيكي هادئ بخط عربي ذهبي وزخرفة جانبية رقيقة.', image: 'images/IMG-20261225-WA0143.jpg' },
+      { id: 5, category: 'katb-ketab', title: 'منديل كتب كتاب أحمد وإيمان', desc: 'منديل كتب كتاب مزين بباقة ورود وردية وكحلية مطرزة يدوياً.', image: 'images/IMG-20261225-WA0146.jpg' },
+      { id: 6, category: 'katb-ketab', title: 'منديل كتب كتاب أحمد وريهام', desc: 'منديل أبيض فاخر بزهور بارزة متناسقة وحواف دانتيل عريضة.', image: 'images/IMG-20261225-WA0155.jpg' },
+      { id: 7, category: 'katb-ketab', title: 'منديل كتب كتاب شريف ونورهان مع كارت', desc: 'منديل مطرز باللون النبيتي مع برواز صورة أنتِ لي مزين باللؤلؤ.', image: 'images/IMG-20261225-WA0156.jpg' },
+      { id: 8, category: 'katb-ketab', title: 'منديل كتب كتاب شريف ونورهان', desc: 'تفاصيل ورود نبيتي بارزة مع خرز ولؤلؤ ناعم يبرز جمال الأسماء.', image: 'images/IMG-20261225-WA0157.jpg' },
+      { id: 9, category: 'katb-ketab', title: 'طقم كتب كتاب متكامل شريف ونورهان', desc: 'طقم كتب كتاب كامل يضم المنديل والبرواز وكارت الصورة بتصميم موحد.', image: 'images/IMG-20261225-WA0158.jpg' },
+      { id: 10, category: 'katb-ketab', title: 'منديل كتب كتاب أحمد ودعاء', desc: 'تصميم بسيط وأنيق بإكليل أوراق ذهبية حول أسماء العروسين.', image: 'images/IMG-20261225-WA0161.jpg' },
+      { id: 11, category: 'katb-ketab', title: 'منديل كتب كتاب محمد ورضوى', desc: 'منديل بتطريز فضي لامع مرصع بفصوص صغيرة وحواف دانتيل.', image: 'images/IMG-20261225-WA0162.jpg' },
+      { id: 12, category: 'katb-ketab', title: 'تفاصيل منديل محمد ورضوى', desc: 'لقطة قريبة تبرز دقة الغرز الفضية وتوزيع الفصوص الهادئة.', image: 'images/IMG-20261225-WA0163.jpg' },
+      { id: 13, category: 'katb-ketab', title: 'طقم منديل وبرواز محمد ورضوى', desc: 'طقم فضي متناسق يجمع بين المنديل وبرواز كتب الكتاب الكلاسيكي.', image: 'images/IMG-20261225-WA0164.jpg' },
+      { id: 14, category: 'katb-ketab', title: 'منديل كتب كتاب علي وشيماء', desc: 'زخرفة ذهبية دائرية متقنة مع حبات لؤلؤ وحواف دانتيل ناعمة.', image: 'images/IMG-20261225-WA0170.jpg' },
+      { id: 15, category: 'katb-ketab', title: 'تفاصيل منديل علي وشيماء', desc: 'لقطة جانبية تبرز تناسق الخط العربي والزخرفة الذهبية الرقيقة.', image: 'images/IMG-20261225-WA0171.jpg' },
+      { id: 16, category: 'katb-ketab', title: 'منديل كتب كتاب أمير وندى', desc: 'ورود باستيل ناعمة مع خط هادئ وإطار دانتيل أنيق.', image: 'images/IMG-20261225-WA0177.jpg' },
+      { id: 17, category: 'katb-ketab', title: 'منديل كتب كتاب أحمد وحبيبة', desc: 'ستايل مينيمال رقيق بإغصان ذهبية خفيفة حول الأسماء والتاريخ.', image: 'images/IMG-20261225-WA0181.jpg' },
+      { id: 18, category: 'katb-ketab', title: 'منديل كتب كتاب كريم وروان', desc: 'تصميم رومانسي بفراشات باستيل ناعمة ورسم عروسين أنيق.', image: 'images/IMG-20261225-WA0188.jpg' },
+      { id: 19, category: 'katb-ketab', title: 'منديل كتب كتاب أحمد وإسراء', desc: 'تطريز فضي راقي مع زهور بارزة ولؤلؤ ورسم عروسين.', image: 'images/IMG-20261225-WA0192.jpg' },
+      { id: 20, category: 'katb-ketab', title: 'منديل كتب كتاب عبدالحميد وشيرين', desc: 'ورود وردية مطرزة يدوياً مع قلم كتب كتاب مزين بنفس الهوية.', image: 'images/IMG-20261225-WA0202.jpg' },
+      { id: 21, category: 'katb-ketab', title: 'طقم كتب كتاب عبدالحميد وشيرين', desc: 'طقم عروسين متكامل يشمل المنديل والبرواز والقلم وطوق العروسة.', image: 'images/IMG-20261225-WA0203.jpg' },
+      { id: 22, category: 'katb-ketab', title: 'منديل كتب كتاب أحمد وزينة', desc: 'زهور وردية وفراشات ناعمة على قماش فاخر بدانتيل أنيق.', image: 'images/IMG-20261225-WA0206.jpg' },
+      { id: 23, category: 'katb-ketab', title: 'منديل كتب كتاب محمد وتسنيم', desc: 'تطريز ذهبي متقن بزخرفة كلاسيكية وتنسيق هادئ.', image: 'images/IMG-20261225-WA0207.jpg' },
+      { id: 24, category: 'katb-ketab', title: 'منديل كتب كتاب علي ونادين', desc: 'إطار أوراق وأزهار دافئة بدرجات الترابي والبرونزي الهادئ.', image: 'images/IMG-20261225-WA0208.jpg' },
+      { id: 25, category: 'katb-ketab', title: 'طقم منديل وبرواز ربيع وولاء', desc: 'طقم أبيض وذهبي أنيق يوثق أجمل لحظات كتب الكتاب.', image: 'images/IMG-20261225-WA0213.jpg' },
+      { id: 26, category: 'katb-ketab', title: 'منديل كتب كتاب أيمن ومنار', desc: 'إكليل لؤلؤي ناعم مع رسم عروسين وخط عربي متقن.', image: 'images/IMG-20261225-WA0215.jpg' },
+      { id: 27, category: 'katb-ketab', title: 'منديل كتب كتاب Mahmoud & Nabila', desc: 'تطريز عصري باللغة الإنجليزية مع أوراق زيتون ناعمة.', image: 'images/IMG-20261225-WA0219.jpg' },
+      { id: 28, category: 'katb-ketab', title: 'منديل كتب كتاب شمس وشروق', desc: 'ألوان وردية وبرتقالية مبهجة مع رسم عروسين وتاريخ اليوم.', image: 'images/IMG-20261225-WA0226.jpg' },
+      { id: 29, category: 'katb-ketab', title: 'منديل كتب كتاب وبرواز محمد وريم', desc: 'طقم سماوي وأبيض راقي بأزهار لؤلؤية متناسقة.', image: 'images/IMG-20261225-WA0227.jpg' },
+      { id: 30, category: 'katb-ketab', title: 'منديل كتب كتاب بلال ونهال', desc: 'ورود سماوية وبيضاء بارزة مع رسم عروسين وتفاصيل ناعمة.', image: 'images/IMG-20261225-WA0228.jpg' },
+      { id: 31, category: 'katb-ketab', title: 'تفاصيل منديل محمد وريم', desc: 'لقطة قريبة تبرز جمال الورد السماوي وتطريز الأسماء.', image: 'images/IMG-20261225-WA0229.jpg' },
+      { id: 32, category: 'katb-ketab', title: 'طقم كتب كتاب بلال ونهال', desc: 'طقم متكامل باللون السماوي واللؤلؤي مع البرواز المخصص.', image: 'images/IMG-20261225-WA0230.jpg' },
+      { id: 33, category: 'katb-ketab', title: 'منديل كتب كتاب سامح وبسملة', desc: 'إطار دائري ذهبي رقيق مع لمسة ورد موف هادئة.', image: 'images/IMG-20261225-WA0232.jpg' },
+      { id: 34, category: 'katb-ketab', title: 'منديل كتب كتاب إسلام وبسملة', desc: 'زخرفة فضية أنيقة ورسم عروسين على خلفية كريمي ناعمة.', image: 'images/IMG-20261225-WA0236.jpg' },
+      { id: 35, category: 'katb-ketab', title: 'منديل كتب كتاب عبدالله وفاطمة', desc: 'تطريز باللون النبيتي الهادي مع رسم عروسين وتنسيق راقي.', image: 'images/IMG-20261225-WA0241.jpg' },
+      { id: 36, category: 'katb-ketab', title: 'منديل كتب كتاب محمد وضحى', desc: 'أغصان وردية وكحلية ناعمة مع خط عربي وتاريخ مخصص.', image: 'images/IMG-20261225-WA0242.jpg' },
+      { id: 37, category: 'katb-ketab', title: 'منديل كتب كتاب أحمد وآية', desc: 'تصميم عصري يجمع بين الخط العربي والنص الإنجليزي ورسم عروسين.', image: 'images/IMG-20261225-WA0248.jpg' },
+      { id: 38, category: 'katb-ketab', title: 'منديل كتب كتاب يوسف ومي', desc: 'منديل أنيق بخط عربي واضح مع رسم عروسين وتاريخ المناسبة.', image: 'images/IMG-20261225-WA0249.jpg' },
+      { id: 39, category: 'katb-ketab', title: 'طقم كتب كتاب محمد وأمينة', desc: 'طقم متكامل يشمل المنديل والبرواز ومراية يد وحرف مخصص.', image: 'images/IMG-20261225-WA0252.jpg' },
+      { id: 40, category: 'katb-ketab', title: 'منديل كتب كتاب محمد وأمينة', desc: 'ورود ذهبية ولؤلؤية بارزة فاخرة تضيف لمسة ملكية للمنديل.', image: 'images/IMG-20261225-WA0253.jpg' },
 
-      // 2) أطقم الأطفال والمواليد (35 قطعة)
-      { id: 18, category: 'baby-sets', title: 'طقم مواليد مطرز بالاسم #1',   desc: 'طقم استقبال مولود ناعم مطرز بالاسم حسب الطلب بتفاصيل رقيقة.',     image: 'images/baby-sets-01.jpg' },
-      { id: 19, category: 'baby-sets', title: 'طقم مواليد تطريز يدوي #2',    desc: 'خامات لطيفة على بشرة الطفل مع تطريز يدوي أنيق ومتقن.',           image: 'images/baby-sets-02.jpg' },
-      { id: 20, category: 'baby-sets', title: 'طقم سبوع مخصص #3',            desc: 'تصميم مميز لحفلات السبوع والاستقبال مع تنسيق ألوان هادئ.',       image: 'images/baby-sets-03.jpg' },
-      { id: 21, category: 'baby-sets', title: 'طقم أطفال رسومات لطيفة #4',   desc: 'تطريز رسومات طفولية مبهجة تمنح القطعة طابعاً دافئاً ومميزاً.',  image: 'images/baby-sets-04.jpg' },
-      { id: 22, category: 'baby-sets', title: 'طقم مواليد باستيل #5',        desc: 'درجات باستيل ناعمة تناسب المواليد مع إمكانية اختيار الألوان.',   image: 'images/baby-sets-05.jpg' },
-      { id: 23, category: 'baby-sets', title: 'طقم بيبي مطرز #6',            desc: 'قطعة هاند ميد مثالية كهدية استقبال راقية ومختلفة.',              image: 'images/baby-sets-06.jpg' },
-      { id: 24, category: 'baby-sets', title: 'طقم مولودة وردي ناعم #7',     desc: 'تفاصيل وردية ناعمة وتطريز دقيق يضفي لمسة رقيقة للمولودة.',       image: 'images/baby-sets-07.jpg' },
-      { id: 25, category: 'baby-sets', title: 'طقم مولود ألوان هادئة #8',    desc: 'تنسيق متوازن وألوان دافئة منفذة يدوياً بعناية فائقة.',           image: 'images/baby-sets-08.jpg' },
-      { id: 26, category: 'baby-sets', title: 'طقم استقبال بيبي #9',         desc: 'تصميم أنيق لتجهيزات المستشفى والاستقبال بتفاصيل مخصصة.',         image: 'images/baby-sets-09.jpg' },
-      { id: 27, category: 'baby-sets', title: 'طقم أطفال تطريز خاص #10',     desc: 'تطريز الاسم أو التاريخ حسب الرغبة بخيوط عالية الجودة.',          image: 'images/baby-sets-10.jpg' },
-      { id: 28, category: 'baby-sets', title: 'طقم مواليد كلاسيك #11',       desc: 'طابع كلاسيكي هادئ يجمع بين النعومة والشياكة في التنفيذ.',        image: 'images/baby-sets-11.jpg' },
-      { id: 29, category: 'baby-sets', title: 'طقم بيبي دافئ ومريح #12',     desc: 'خامة مريحة مع تطريز ناعم لا يسبب أي إزعاج للطفل.',               image: 'images/baby-sets-12.jpg' },
-      { id: 30, category: 'baby-sets', title: 'طقم هدية مولود #13',          desc: 'اختيار مثالي لهدية مولود جديدة بتفاصيل مخصصة باسم الطفل.',       image: 'images/baby-sets-13.jpg' },
-      { id: 31, category: 'baby-sets', title: 'طقم مواليد بالاسم والتاريخ #14', desc: 'توثيق اسم وتاريخ ميلاد طفلكِ بتطريز يدوي يدوم كذكرى جميلة.',  image: 'images/baby-sets-14.jpg' },
-      { id: 32, category: 'baby-sets', title: 'طقم أطفال ناعم #15',          desc: 'ألوان هادئة وخياطة نظيفة تعكس دقة العمل اليدوي.',                image: 'images/baby-sets-15.jpg' },
-      { id: 33, category: 'baby-sets', title: 'طقم استقبال مميز #16',        desc: 'تصميم متكامل يضيف لمسة جمال وأناقة لإطلالة المولود.',            image: 'images/baby-sets-16.jpg' },
-      { id: 34, category: 'baby-sets', title: 'طقم بيبي تطريز زهور #17',     desc: 'زخرفة زهور صغيرة ناعمة مع اسم الطفل في المنتصف.',                image: 'images/baby-sets-17.jpg' },
-      { id: 35, category: 'baby-sets', title: 'طقم مواليد كريمي #18',        desc: 'لون كريمي أنيق يليق بالبنات والأولاد بتفاصيل راقية.',            image: 'images/baby-sets-18.jpg' },
-      { id: 36, category: 'baby-sets', title: 'طقم أطفال مخصص #19',          desc: 'تنفيذ خاص بالكامل حسب المقاس والألوان المطلوبة.',                image: 'images/baby-sets-19.jpg' },
-      { id: 37, category: 'baby-sets', title: 'طقم مولود بتفاصيل دقيقة #20', desc: 'غرز تطريز متقنة وتوزيع لوني هادئ ومريح للعين.',                 image: 'images/baby-sets-20.jpg' },
-      { id: 38, category: 'baby-sets', title: 'طقم سبوع أنيق #21',           desc: 'إطلالة لطيفة ومميزة لطفلكِ في يوم السبوع والتصوير.',             image: 'images/baby-sets-21.jpg' },
-      { id: 39, category: 'baby-sets', title: 'طقم بيبي هاند ميد #22',       desc: 'مصنوع يدوياً بكل حب ليناسب أجمل بدايات طفلكِ.',                  image: 'images/baby-sets-22.jpg' },
-      { id: 40, category: 'baby-sets', title: 'طقم مواليد أخضر باستيل #23',  desc: 'تناغم لطيف مع الأخضر الباستيل والكريمي لإطلالة عصرية.',          image: 'images/baby-sets-23.jpg' },
-      { id: 41, category: 'baby-sets', title: 'طقم أطفال تذكاري #24',        desc: 'قطعة لطيفة يمكن الاحتفاظ بها كذكرى مميزة لمرحلة الطفولة.',       image: 'images/baby-sets-24.jpg' },
-      { id: 42, category: 'baby-sets', title: 'طقم مولود ناعم #25',          desc: 'تصميم خفيف وأنيق بخامات مريحة وتطريز واضح.',                     image: 'images/baby-sets-25.jpg' },
-      { id: 43, category: 'baby-sets', title: 'طقم استقبال راقي #26',        desc: 'تنسيق متقن يجمع بين البساطة والفخامة في آنٍ واحد.',              image: 'images/baby-sets-26.jpg' },
-      { id: 44, category: 'baby-sets', title: 'طقم بيبي مطرز باسم #27',      desc: 'إضافة اسم طفلكِ بتطريز ناعم ومتين يحافظ على شكله.',              image: 'images/baby-sets-27.jpg' },
-      { id: 45, category: 'baby-sets', title: 'طقم مواليد مودرن #28',        desc: 'تصميم عصري هادئ مناسب لجلسات التصوير والاستقبال.',               image: 'images/baby-sets-28.jpg' },
-      { id: 46, category: 'baby-sets', title: 'طقم أطفال بألوان دافئة #29',  desc: 'درجات دافئة متناسقة منفذة بعناية عالية في كل تفصيلة.',           image: 'images/baby-sets-29.jpg' },
-      { id: 47, category: 'baby-sets', title: 'طقم مولود فريد #30',          desc: 'كل قطعة تُنفّذ يدوياً لتكون فريدة ومخصصة لطفلكِ.',              image: 'images/baby-sets-30.jpg' },
-      { id: 48, category: 'baby-sets', title: 'طقم بيبي رقيق #31',           desc: 'لمسات هادئة تعبّر عن براءة وجمال مرحلة المواليد.',               image: 'images/baby-sets-31.jpg' },
-      { id: 49, category: 'baby-sets', title: 'طقم استقبال كامل #32',        desc: 'تنسيق أنيق وجاهز ليكون هدية فاخرة أو تجهيزاً مميزاً.',          image: 'images/baby-sets-32.jpg' },
-      { id: 50, category: 'baby-sets', title: 'طقم مواليد بتطريز مخصص #33',  desc: 'اختاري الشكل والخط والألوان وهننفذهالك بأعلى جودة.',             image: 'images/baby-sets-33.jpg' },
-      { id: 51, category: 'baby-sets', title: 'طقم أطفال لطيف #34',          desc: 'تصميم محبب وتفاصيل متقنة تناسب الاستخدام والتصوير.',             image: 'images/baby-sets-34.jpg' },
-      { id: 52, category: 'baby-sets', title: 'طقم مواليد جاليري نونا #35',  desc: 'لمسة جاليري نونا الخاصة في التطريز والتشطيب النهائي.',           image: 'images/baby-sets-35.jpg' },
+      // 2) أطقم الأطفال والمواليد (63 صورة)
+      { id: 41, category: 'baby-sets', title: 'فستان مولودة آيلين', desc: 'فستان تول كريمي ناعم مطرز بالاسم مع تفاصيل دانتيل رقيقة.', image: 'images/IMG-20261225-WA0118.jpg' },
+      { id: 42, category: 'baby-sets', title: 'طقم مولود يونس', desc: 'طقم مواليد متكامل بتطريز حوت بحري لطيف وألوان سماوية.', image: 'images/IMG-20261225-WA0121.jpg' },
+      { id: 43, category: 'baby-sets', title: 'طقم مولودة روفان', desc: 'طقم بيبي ناعم بتطريز وردي رقيق يشمل الكوفرتة والسالوبيت والمريلة.', image: 'images/IMG-20261225-WA0122.jpg' },
+      { id: 44, category: 'baby-sets', title: 'طقم مولود موسى', desc: 'طقم أبيض أنيق بإكليل أوراق خضراء وكحلية مطرز بالاسم.', image: 'images/IMG-20261225-WA0123.jpg' },
+      { id: 45, category: 'baby-sets', title: 'طقم مولودة آمال', desc: 'طقم استقبال دانتيل فاخر مزين بفراشات ذهبية بارزة.', image: 'images/IMG-20261225-WA0127.jpg' },
+      { id: 46, category: 'baby-sets', title: 'طقم مولودة عائشة', desc: 'تطريز ورود حمراء ناعمة مع عبارة قرة عين لوالديها.', image: 'images/IMG-20261225-WA0128.jpg' },
+      { id: 47, category: 'baby-sets', title: 'طقم مولود يزن بتاج ذهبي', desc: 'طقم مواليد أنيق بعبارة ولي العهد وتاج ذهبي فاخر.', image: 'images/IMG-20261225-WA0129.jpg' },
+      { id: 48, category: 'baby-sets', title: 'طقم مولود يزن مع الطاقية', desc: 'إطلالة متكاملة ليزن مع طاقية وبونبون سماوي ناعم.', image: 'images/IMG-20261225-WA0130.jpg' },
+      { id: 49, category: 'baby-sets', title: 'طقم مولودة آيلا أرنوبة', desc: 'طقم كيوت بتطريز أرنوبة لطيفة وكور فوشيا مبهجة.', image: 'images/IMG-20261225-WA0131.jpg' },
+      { id: 50, category: 'baby-sets', title: 'طقم مولود سند أجنحة', desc: 'طقم مواليد سماوي بتطريز أجنحة ملائكية رقيقة بالاسم.', image: 'images/IMG-20261225-WA0132.jpg' },
+      { id: 51, category: 'baby-sets', title: 'طقم مولود سند بحرف S', desc: 'تنسيق متكامل للسالوبيت والمريلة والطاقية بحرف S مطرز.', image: 'images/IMG-20261225-WA0133.jpg' },
+      { id: 52, category: 'baby-sets', title: 'طقم مولود زين', desc: 'طقم أبيض وسماوي هادئ مع حرف Z وإكليل أوراق ناعم.', image: 'images/IMG-20261225-WA0134.jpg' },
+      { id: 53, category: 'baby-sets', title: 'طقم مولود محمد بن السيد', desc: 'طقم دبدوب لطيف وغيوم سماوية مطرز باسم الطفل.', image: 'images/IMG-20261225-WA0135.jpg' },
+      { id: 54, category: 'baby-sets', title: 'طقم مولودة نهال بوكس هدية', desc: 'طقم استقبال مولودة مرتب بعناية داخل بوكس هدية أنيق.', image: 'images/IMG-20261225-WA0136.jpg' },
+      { id: 55, category: 'baby-sets', title: 'طقم مولود محمد دبدوب', desc: 'طقم مواليد بتطريز دبدوب بني ونجوم زرقاء مبهجة.', image: 'images/IMG-20261225-WA0137.jpg' },
+      { id: 56, category: 'baby-sets', title: 'كوفرتة مولودة نهال', desc: 'كوفرتة دانتيل ناعمة مطرزة بعبارة قرة عين لوالديها وفراشة.', image: 'images/IMG-20261225-WA0138.jpg' },
+      { id: 57, category: 'baby-sets', title: 'سالوبيت مولودة نهال', desc: 'سالوبيت بدانتيل فاخر وفراشات بارزة مطرزة بالاسم.', image: 'images/IMG-20261225-WA0139.jpg' },
+      { id: 58, category: 'baby-sets', title: 'طقم مولودة نهال كامل', desc: 'عرض متكامل للطقم مع الطاقية والكفوف والجورب المطرز.', image: 'images/IMG-20261225-WA0140.jpg' },
+      { id: 59, category: 'baby-sets', title: 'تفاصيل طقم نهال دانتيل', desc: 'لقطة قريبة تبرز جمال الدانتيل والفراشة المطرزة باللؤلؤ.', image: 'images/IMG-20261225-WA0141.jpg' },
+      { id: 60, category: 'baby-sets', title: 'طقم مولودة نهال بحرف N', desc: 'تنسيق وردي وذهبي ناعم مع حرف N على الكوفرتة.', image: 'images/IMG-20261225-WA0142.jpg' },
+      { id: 61, category: 'baby-sets', title: 'طقم مولود فهد أوف وايت', desc: 'طقم أوف وايت دافئ بتطريز تاج ذهبي ودبدوب لطيف.', image: 'images/IMG-20261225-WA0144.jpg' },
+      { id: 62, category: 'baby-sets', title: 'طقم مولود فهد متكامل', desc: 'عرض كامل للطقم مع حرف F والطاقية والمستلزمات.', image: 'images/IMG-20261225-WA0145.jpg' },
+      { id: 63, category: 'baby-sets', title: 'طقم مولود نوح بحري', desc: 'ثيم بحري مميز بمركب ومرساة وعبارة سند أبيه وعضد أخيه.', image: 'images/IMG-20261225-WA0159.jpg' },
+      { id: 64, category: 'baby-sets', title: 'طقم مولود عمر دبدوب', desc: 'طقم دبدوب عسلي ونجوم ذهبية دافئة ومريحة للمولود.', image: 'images/IMG-20261225-WA0160.jpg' },
+      { id: 65, category: 'baby-sets', title: 'فستان مولودة رهف', desc: 'فستان تول أبيض رقيق مزين بفراشات ذهبية وحبات لؤلؤ.', image: 'images/IMG-20261225-WA0165.jpg' },
+      { id: 66, category: 'baby-sets', title: 'طقم مولودة رهف تاج وردي', desc: 'طقم استقبال بالاسم مع تاج وردي ناعم وتفاصيل رقيقة.', image: 'images/IMG-20261225-WA0167.jpg' },
+      { id: 67, category: 'baby-sets', title: 'طقم مولودة رهف متكامل', desc: 'طقم كبير يجمع الفستان والسالوبيت والمريلة والطاقية.', image: 'images/IMG-20261225-WA0168.jpg' },
+      { id: 68, category: 'baby-sets', title: 'طقم مولودة آيلا كامل', desc: 'عرض متكامل لثيم الأرنوبة اللطيف مع الكوفرتة والطاقية.', image: 'images/IMG-20261225-WA0169.jpg' },
+      { id: 69, category: 'baby-sets', title: 'فستان مولودة جوري', desc: 'فستان دانتيل فاخر بتطريز زهور وردية وفراشة ذهبية.', image: 'images/IMG-20261225-WA0172.jpg' },
+      { id: 70, category: 'baby-sets', title: 'سالوبيت مولودة توانا', desc: 'إكليل زهور وردية بارزة يحيط باسم المولودة بعناية.', image: 'images/IMG-20261225-WA0173.jpg' },
+      { id: 71, category: 'baby-sets', title: 'تفاصيل طقم توانا', desc: 'لقطة قريبة لتطريز الفراشة السماوية والدانتيل الناعم.', image: 'images/IMG-20261225-WA0174.jpg' },
+      { id: 72, category: 'baby-sets', title: 'طقم مولودة توانا بحرف T', desc: 'طقم متناسق يجمع بين الكوفرتة والسالوبيت والمريلة.', image: 'images/IMG-20261225-WA0175.jpg' },
+      { id: 73, category: 'baby-sets', title: 'طقم مولودة توانا كامل', desc: 'عرض شامل لكل قطع طقم توانا بتطريز أزهار رقيق.', image: 'images/IMG-20261225-WA0176.jpg' },
+      { id: 74, category: 'baby-sets', title: 'طقم مولود محمد أجنحة', desc: 'تطريز أجنحة بيضاء ناعمة وحرف M بأسلوب بسيط وراقي.', image: 'images/IMG-20261225-WA0178.jpg' },
+      { id: 75, category: 'baby-sets', title: 'طقم مولود يزن سماوي', desc: 'تطريز سماوي هادئ مع أزهار زرقاء وصفراء مبهجة.', image: 'images/IMG-20261225-WA0179.jpg' },
+      { id: 76, category: 'baby-sets', title: 'طقم مولود يزن إكليل ورود', desc: 'إكليل ورود زرقاء وصفراء بارزة على سالوبيت أبيض ناعم.', image: 'images/IMG-20261225-WA0180.jpg' },
+      { id: 77, category: 'baby-sets', title: 'فستان مولودة خديجة', desc: 'فستان دانتيل رقيق بتطريز طيور وزهور وردية ناعمة.', image: 'images/IMG-20261225-WA0182.jpg' },
+      { id: 78, category: 'baby-sets', title: 'طقم مولودة خديجة متكامل', desc: 'الفستان المطرز مع تيشيرت وجورب متناسقين كطقم هدية.', image: 'images/IMG-20261225-WA0183.jpg' },
+      { id: 79, category: 'baby-sets', title: 'طقم مولودة زينة', desc: 'تطريز زهور حمراء ناعمة وحرف Z على خلفية بيضاء.', image: 'images/IMG-20261225-WA0189.jpg' },
+      { id: 80, category: 'baby-sets', title: 'طقم مولودة لين', desc: 'تطريز وردي وقلب ناعم مع طاقية ومريلة متناسقة.', image: 'images/IMG-20261225-WA0191.jpg' },
+      { id: 81, category: 'baby-sets', title: 'طقم مولود زين أوراق', desc: 'إكليل أوراق سماوي وكحلي هادئ مع حرف Z.', image: 'images/IMG-20261225-WA0193.jpg' },
+      { id: 82, category: 'baby-sets', title: 'طقم مولود يزن أوراق', desc: 'إكليل أوراق أسود وكحلي عصري وأنيق للمولود.', image: 'images/IMG-20261225-WA0194.jpg' },
+      { id: 83, category: 'baby-sets', title: 'بوكس هدية مولودة حياة', desc: 'تغليف فاخر بشريط ستان وردي جاهز للإهداء والاستقبال.', image: 'images/IMG-20261225-WA0195.jpg' },
+      { id: 84, category: 'baby-sets', title: 'طقم توأم زين ويزن', desc: 'طقم توأم متناغم في بوكسين هدايا بتطريز أوراق أنيق.', image: 'images/IMG-20261225-WA0196.jpg' },
+      { id: 85, category: 'baby-sets', title: 'طقم مولودة مليكة', desc: 'إكليل ورود فوشيا وتفاصيل فراشات لطيفة ومبهجة.', image: 'images/IMG-20261225-WA0199.jpg' },
+      { id: 86, category: 'baby-sets', title: 'طقم مولود مالك', desc: 'تطريز أزرق باستيل هادئ مع حرف M ونجوم ناعمة.', image: 'images/IMG-20261225-WA0200.jpg' },
+      { id: 87, category: 'baby-sets', title: 'طقم توأم مالك ومليكة', desc: 'تنسيق متكامل ومبهج يجمع طقمي مالك ومليكة معاً.', image: 'images/IMG-20261225-WA0201.jpg' },
+      { id: 88, category: 'baby-sets', title: 'طقم مولودة ديالا', desc: 'ورود نبيتي ناعمة مع عبارة قرة عين لوالديها على الكوفرتة.', image: 'images/IMG-20261225-WA0204.jpg' },
+      { id: 89, category: 'baby-sets', title: 'طقم مولودة ديالا كامل', desc: 'عرض كامل للسالوبيت والمريلة والطاقية بتطريز وردي رقيق.', image: 'images/IMG-20261225-WA0205.jpg' },
+      { id: 90, category: 'baby-sets', title: 'طقم مولود خالد', desc: 'تاج ذهبي وإكليل زهور على خامة أوف وايت فاخرة.', image: 'images/IMG-20261225-WA0209.jpg' },
+      { id: 91, category: 'baby-sets', title: 'طقم مولود سفيان', desc: 'تطريز أزرق سماوي هادئ مع حرف S وأغصان رقيقة.', image: 'images/IMG-20261225-WA0210.jpg' },
+      { id: 92, category: 'baby-sets', title: 'تفاصيل طقم سفيان', desc: 'تطريز عبارة رضي الله عنك وأرضاك بخط عربي متقن.', image: 'images/IMG-20261225-WA0211.jpg' },
+      { id: 93, category: 'baby-sets', title: 'طقم مولود يونس كرتوني', desc: 'ثيم طفولي مبهج بألوان سماوية مع طاقية ومريلة.', image: 'images/IMG-20261225-WA0214.jpg' },
+      { id: 94, category: 'baby-sets', title: 'طقم مولودة فيروز', desc: 'تطريز أرجواني وتاج برنسيس مع حرف F ومستلزمات متكاملة.', image: 'images/IMG-20261225-WA0216.jpg' },
+      { id: 95, category: 'baby-sets', title: 'سالوبيت ومريلة فيروز', desc: 'لقطة واضحة لتفاصيل التطريز والألوان الهادئة.', image: 'images/IMG-20261225-WA0217.jpg' },
+      { id: 96, category: 'baby-sets', title: 'طقم مولودة وتين موف', desc: 'تطريز وردي وموف ناعم مع حرف W بتشطيب متقن.', image: 'images/IMG-20261225-WA0218.jpg' },
+      { id: 97, category: 'baby-sets', title: 'طقم مولودة آيلا ورود', desc: 'إكليل ورود حمراء وذهبية فاخرة على سالوبيت أبيض.', image: 'images/IMG-20261225-WA0223.jpg' },
+      { id: 98, category: 'baby-sets', title: 'طقم مولودة آيلا ورود كامل', desc: 'عرض متكامل مع الكوفرتة والمريلة والطاقية والكفوف.', image: 'images/IMG-20261225-WA0224.jpg' },
+      { id: 99, category: 'baby-sets', title: 'طقم مولود يونس تاج سماوي', desc: 'تاج سماوي لطيف مع تطريز أزهار وألوان صافية.', image: 'images/IMG-20261225-WA0231.jpg' },
+      { id: 100, category: 'baby-sets', title: 'فستان مولودة حور', desc: 'فستان دانتيل رقيق بتطريز ورود حمراء وفراشات صغيرة.', image: 'images/IMG-20261225-WA0238.jpg' },
+      { id: 101, category: 'baby-sets', title: 'طقم مولودة وتين فيونكة', desc: 'زهور وردية وموف مع فيونكة ناعمة وتطريز واضح.', image: 'images/IMG-20261225-WA0240.jpg' },
+      { id: 102, category: 'baby-sets', title: 'طقم مولودة أميرة', desc: 'فراشات وردية وقلوب ناعمة مع مريلة وكفوف مطرزة.', image: 'images/IMG-20261225-WA0245.jpg' },
+      { id: 103, category: 'baby-sets', title: 'طقم مولود دانيال', desc: 'إكليل زهور سماوية وكحلية ناعمة يحيط باسم الطفل.', image: 'images/IMG-20261225-WA0247.jpg' },
 
-      // 3) المكرمية وديكور الغرف (6 قطع)
-      { id: 53, category: 'macrame', title: 'مكرمية ديكور حائط #1',    desc: 'مكرمية يدوية بخيوط قطنية ناعمة تضفي دفئاً على ديكور الغرفة.',        image: 'images/macrame-01.jpg' },
-      { id: 54, category: 'macrame', title: 'مكرمية بتصميم بوهو #2',   desc: 'قطعة ديكور بوهيمية أنيقة منفذة بعُقد متقنة وألوان طبيعية.',          image: 'images/macrame-02.jpg' },
-      { id: 55, category: 'macrame', title: 'مكرمية لغرف الأطفال #3',  desc: 'ديكور لطيف وهادئ مناسب لغرف الأطفال والبيبي بتفاصيل ناعمة.',         image: 'images/macrame-03.jpg' },
-      { id: 56, category: 'macrame', title: 'مكرمية معلقة أنيقة #4',   desc: 'تصميم يدوي متوازن يمنح الحائط لمسة فنية راقية ودافئة.',              image: 'images/macrame-04.jpg' },
-      { id: 57, category: 'macrame', title: 'ديكور مكرمية مخصص #5',    desc: 'إمكانية تنفيذ المقاس واللون المناسبين لمساحة غرفتكِ.',               image: 'images/macrame-05.jpg' },
-      { id: 58, category: 'macrame', title: 'قطعة مكرمية فاخرة #6',    desc: 'تشطيب يدوي دقيق بخامات قطنية عالية الجودة تدوم طويلاً.',             image: 'images/macrame-06.jpg' },
+      // 3) المكرمية وديكور الغرف (7 صورة)
+      { id: 104, category: 'macrame', title: 'مكرمية سحابة باسم الحسن', desc: 'مكرمية يدوية بشكل سحابة وقوس قزح وأوراق شجر ناعمة.', image: 'images/IMG-20261225-WA0184.jpg' },
+      { id: 105, category: 'macrame', title: 'مكرمية سحابة باسم محمد سماوي', desc: 'خيوط قطنية باستيل سماوية وكريمية لتزيين غرف الأطفال.', image: 'images/IMG-20261225-WA0185.jpg' },
+      { id: 106, category: 'macrame', title: 'مكرمية سحابة مضيئة باسم علي', desc: 'ديكور مكرمية بوهيمي مزود بإضاءة دافئة لإطلالة ساحرة.', image: 'images/IMG-20261225-WA0186.jpg' },
+      { id: 107, category: 'macrame', title: 'مكرمية سحابة باسم محمد ترابي', desc: 'قوس قزح بدرجات دافئة وأوراق شجر بنية متناسقة.', image: 'images/IMG-20261225-WA0187.jpg' },
+      { id: 108, category: 'macrame', title: 'مكرمية سحابة باسم زين', desc: 'تصميم بوهو أنيق ومميز يناسب غرف المواليد والأطفال.', image: 'images/IMG-20261225-WA0190.jpg' },
+      { id: 109, category: 'macrame', title: 'مكرمية سحابة مالك ومليكة', desc: 'قطعة مكرمية مخصصة للتوأم بتفاصيل ناعمة وألوان طبيعية.', image: 'images/IMG-20261225-WA0197.jpg' },
+      { id: 110, category: 'macrame', title: 'مكرمية سحابة قوس قزح', desc: 'تصميم قوس قزح وأوراق شجر بألوان ترابية هادئة ودافئة.', image: 'images/IMG-20261225-WA0198.jpg' },
 
-      // 4) صواني خطوبة وبراويز كتب كتاب (9 قطع)
-      { id: 59, category: 'trays-frames', title: 'صينية خطوبة مخصصة #1',       desc: 'صينية خطوبة أنيقة بتنسيق خاص وتفاصيل راقية تناسب يومكِ المميز.',    image: 'images/trays-frames-01.jpg' },
-      { id: 60, category: 'trays-frames', title: 'برواز كتب كتاب تذكاري #2',   desc: 'برواز أنيق يوثق أسماء العروسين والتاريخ ليبقى ذكرى جميلة.',         image: 'images/trays-frames-02.jpg' },
-      { id: 61, category: 'trays-frames', title: 'صينية خطوبة لمسة ذهبية #3',  desc: 'تنسيق فاخر بلمسات ذهبية هادئة تبرز جمال الخواتم والدبل.',           image: 'images/trays-frames-03.jpg' },
-      { id: 62, category: 'trays-frames', title: 'برواز مطرز يدوياً #4',       desc: 'طارة أو برواز مطرز يدوياً بدقة عالية لإهداء أو ديكور مميز.',        image: 'images/trays-frames-04.jpg' },
-      { id: 63, category: 'trays-frames', title: 'صينية شبكة رقيقة #5',        desc: 'تصميم ناعم ومنسّق يعكس ذوقاً راقياً في تقديم الشبكة والهدايا.',     image: 'images/trays-frames-05.jpg' },
-      { id: 64, category: 'trays-frames', title: 'برواز كتب كتاب بالاسم #6',   desc: 'تخصيص كامل للأسماء والألوان والتاريخ بما يناسب ديكور الحفل.',       image: 'images/trays-frames-06.jpg' },
-      { id: 65, category: 'trays-frames', title: 'صينية خطوبة بورد ناعم #7',   desc: 'تنسيق ورود رقيقة مع قاعدة فاخرة لإطلالة ساحرة في الصور.',           image: 'images/trays-frames-07.jpg' },
-      { id: 66, category: 'trays-frames', title: 'برواز ذكرى زواج #8',         desc: 'هدية راقية ومميزة لتوثيق أجمل المناسبات والذكريات الخاصة.',         image: 'images/trays-frames-08.jpg' },
-      { id: 67, category: 'trays-frames', title: 'طقم صينية وبرواز خطوبة #9',  desc: 'تناغم متكامل بين الألوان والزخارف لإطلالة متناسقة وفاخرة.',         image: 'images/trays-frames-09.jpg' },
+      // 4) صواني خطوبة وبراويز كتب كتاب (13 صورة)
+      { id: 111, category: 'trays-frames', title: 'برواز كتب كتاب أحمد ونور', desc: 'برواز أبيض راقي مزين بزهور بارزة لتوثيق يوم كتب الكتاب.', image: 'images/IMG-20261225-WA0119.jpg' },
+      { id: 112, category: 'trays-frames', title: 'صينية خطوبة وقراءة فاتحة أحمد وحنين', desc: 'صينية قراءة فاتحة باللون السماوي مرصعة بفصوص فضية وفيونكة.', image: 'images/IMG-20261225-WA0124.jpg' },
+      { id: 113, category: 'trays-frames', title: 'برواز مراية كتب كتاب ذهبي', desc: 'برواز مفتوح بمراية ذهبية منقوشة بعبارة وجعل بينكم مودة.', image: 'images/IMG-20261225-WA0153.jpg' },
+      { id: 114, category: 'trays-frames', title: 'غلاف برواز كتب كتاب ذهبي', desc: 'غلاف أبيض فاخر بلمسات زخرفية ذهبية أنيقة.', image: 'images/IMG-20261225-WA0154.jpg' },
+      { id: 115, category: 'trays-frames', title: 'برواز كتب كتاب محمد ورضوى', desc: 'برواز بإطار فضي كلاسيكي متناسق مع طقم كتب الكتاب.', image: 'images/IMG-20261225-WA0166.jpg' },
+      { id: 116, category: 'trays-frames', title: 'صينية خطوبة ودبل مصطفى وروينا', desc: 'صينية لؤلؤي وكحلي أنيقة مع مكان مخصص للساعة أو الدبل.', image: 'images/IMG-20261225-WA0212.jpg' },
+      { id: 117, category: 'trays-frames', title: 'ستاند قراءة فاتحة Youssef & Hagar', desc: 'ستاند أكريليك شفاف مزين بزهور بيضاء رقيقة على قاعدة خشبية.', image: 'images/IMG-20261225-WA0225.jpg' },
+      { id: 118, category: 'trays-frames', title: 'طارة تخرج إسراء 2025', desc: 'طارة مطرزة يدوياً لمناسبة التخرج مع فيونكة موف وإطار ذهبي.', image: 'images/IMG-20261225-WA0233.jpg' },
+      { id: 119, category: 'trays-frames', title: 'صينية خطوبة مراية Ibrahem & Salma', desc: 'صينية مراية محاطة باللؤلؤ مع ورد مجفف وعلبة دبل هندسية.', image: 'images/IMG-20261225-WA0235.jpg' },
+      { id: 120, category: 'trays-frames', title: 'تفاصيل صينية Ibrahem & Salma', desc: 'لقطة قريبة تبرز جمال الخط والورود المجففة وحبات اللؤلؤ.', image: 'images/IMG-20261225-WA0239.jpg' },
+      { id: 121, category: 'trays-frames', title: 'صينية خطوبة مراية Ahmed & Reham', desc: 'صينية مراية دائرية مزينة باللؤلؤ مع علبة دبل هندسية فاخرة.', image: 'images/IMG-20261225-WA0244.jpg' },
+      { id: 122, category: 'trays-frames', title: 'صينية خطوبة ذهبية Hassan & Esraa', desc: 'صينية ذهبية لامعة بالفصوص وحامل دبل بتصميم مميز.', image: 'images/IMG-20261225-WA0254.jpg' },
+      { id: 123, category: 'trays-frames', title: 'طارة تطريز دعاء بالحب والود', desc: 'طارة مطرزة يدوياً بباقة ورود بارزة ملونة وإطار خشبي.', image: 'images/IMG-20261225-WA0255.jpg' },
 
-      // 5) إكسسوارات العروسة ومرايات اليد (12 قطعة)
-      { id: 68, category: 'bridal-mirrors', title: 'مراية يد عروسة مطرزة #1',      desc: 'مراية يد أنيقة بتفاصيل مطرزة تزين إطلالة العروسة وجلسة التصوير.',   image: 'images/bridal-mirrors-01.jpg' },
-      { id: 69, category: 'bridal-mirrors', title: 'إكسسوار عروسة هاند ميد #2',     desc: 'قطعة منفذة يدوياً برقي لتكمل تجهيزات العروسة بأسلوب فريد.',         image: 'images/bridal-mirrors-02.jpg' },
-      { id: 70, category: 'bridal-mirrors', title: 'مراية يد بلمسة لؤلؤ #3',        desc: 'زخرفة لؤلؤية ناعمة تضيف إشراقة وفخامة لمراية اليد.',                image: 'images/bridal-mirrors-03.jpg' },
-      { id: 71, category: 'bridal-mirrors', title: 'مراية عروسة مخصصة بالاسم #4',   desc: 'إمكانية تنفيذ الاسم أو الحروف الأولى لتكون قطعة شخصية مميزة.',      image: 'images/bridal-mirrors-04.jpg' },
-      { id: 72, category: 'bridal-mirrors', title: 'إكسسوار زفاف ناعم #5',          desc: 'تفاصيل دقيقة وخامات مختارة بعناية لإطلالة ناعمة ومتناسقة.',         image: 'images/bridal-mirrors-05.jpg' },
-      { id: 73, category: 'bridal-mirrors', title: 'مراية يد كلاسيكية #6',         desc: 'تصميم كلاسيكي أنيق مناسب لإهداء العروسة أو تجهيزات الفرح.',         image: 'images/bridal-mirrors-06.jpg' },
-      { id: 74, category: 'bridal-mirrors', title: 'مراية يد دانتيل وورد #7',       desc: 'مزيج رقيق بين الدانتيل والورود الناعمة لمظهر رومانسي راقي.',        image: 'images/bridal-mirrors-07.jpg' },
-      { id: 75, category: 'bridal-mirrors', title: 'قطعة عروسة تذكارية #8',         desc: 'تصميم مميز يحتفظ بجماله كذكرى رقيقة ليوم الفرح.',                   image: 'images/bridal-mirrors-08.jpg' },
-      { id: 76, category: 'bridal-mirrors', title: 'مراية يد إطار ذهبي #9',         desc: 'لمسات ذهبية هادئة تمنح المراية طابعاً فاخراً ومميزاً.',             image: 'images/bridal-mirrors-09.jpg' },
-      { id: 77, category: 'bridal-mirrors', title: 'إكسسوار عروسة باستيل #10',      desc: 'ألوان باستيل هادئة متناغمة مع هوية جاليري نونا الرقيقة.',           image: 'images/bridal-mirrors-10.jpg' },
-      { id: 78, category: 'bridal-mirrors', title: 'مراية يد فينتاج أنيقة #11',     desc: 'طابع فينتاج كلاسيكي يبرز جمال التفاصيل اليدوية المتقنة.',           image: 'images/bridal-mirrors-11.jpg' },
-      { id: 79, category: 'bridal-mirrors', title: 'طقم إكسسوار عروسة مخصص #12',    desc: 'تنفيذ يدوي حسب الطلب ليناسب ذوقكِ وألوان يومكِ السعيد.',           image: 'images/bridal-mirrors-12.jpg' }
+      // 5) إكسسوارات العروسة ومرايات اليد (15 صورة)
+      { id: 124, category: 'bridal-mirrors', title: 'مروحة يد عروسة باللؤلؤ', desc: 'مروحة يد أنيقة مزينة بالدانتيل وحبات اللؤلؤ لإطلالة العروسة.', image: 'images/IMG-20261225-WA0147.jpg' },
+      { id: 125, category: 'bridal-mirrors', title: 'كارت صورة أنتِ لي باللؤلؤ', desc: 'إطار صورة تذكاري مزين بحواف اللؤلؤ والفصوص اللامعة.', image: 'images/IMG-20261225-WA0148.jpg' },
+      { id: 126, category: 'bridal-mirrors', title: 'مروحة يد مرصعة بالفصوص', desc: 'مروحة صغيرة عملية مرصعة بالكامل بالفصوص الفضية البراقة.', image: 'images/IMG-20261225-WA0149.jpg' },
+      { id: 127, category: 'bridal-mirrors', title: 'طوق وطرحة عروسة Bride', desc: 'تاج وطرحة عروسة ناعمة مزينة باللؤلؤ لإطلالة جلسة التصوير.', image: 'images/IMG-20261225-WA0150.jpg' },
+      { id: 128, category: 'bridal-mirrors', title: 'مراية ستاند عروسة لؤلؤ', desc: 'مراية ستاند بيضاوية بإطار كامل من حبات اللؤلؤ الأبيض.', image: 'images/IMG-20261225-WA0151.jpg' },
+      { id: 129, category: 'bridal-mirrors', title: 'ظهر مراية ستاند مخصص بالاسم', desc: 'تفاصيل ظهر المراية المزين باللؤلؤ الكثيف والاسم حسب الطلب.', image: 'images/IMG-20261225-WA0152.jpg' },
+      { id: 130, category: 'bridal-mirrors', title: 'مروحة ريش عروسة نغم', desc: 'مروحة ريش بيضاء فاخرة مزينة بالاسم وتاج من اللؤلؤ.', image: 'images/IMG-20261225-WA0220.jpg' },
+      { id: 131, category: 'bridal-mirrors', title: 'مراية يد عروسة بيضاوية', desc: 'مراية يد أنيقة بإطار لؤلؤ وذهبي تناسب تجهيزات العروسة.', image: 'images/IMG-20261225-WA0221.jpg' },
+      { id: 132, category: 'bridal-mirrors', title: 'مراية يد عروسة ريم', desc: 'ظهر مراية مزين بالكامل باللؤلؤ مع اسم ريم وتاج ذهبي.', image: 'images/IMG-20261225-WA0222.jpg' },
+      { id: 133, category: 'bridal-mirrors', title: 'مراية يد عروسة علياء', desc: 'مراية يد فاخرة بلؤلؤ كثيف وتاج ذهبي واسم علياء.', image: 'images/IMG-20261225-WA0234.jpg' },
+      { id: 134, category: 'bridal-mirrors', title: 'مراية يد كلاسيكية باللؤلؤ', desc: 'تصميم كلاسيكي رقيق بإطار لؤلؤي ناعم يناسب كل عروسة.', image: 'images/IMG-20261225-WA0237.jpg' },
+      { id: 135, category: 'bridal-mirrors', title: 'طوق وطرحة BRIDE لؤلؤ', desc: 'طوق عروسة فاخر مرصع باللؤلؤ البارز مع طرحة تول ناعمة.', image: 'images/IMG-20261225-WA0243.jpg' },
+      { id: 136, category: 'bridal-mirrors', title: 'مراية يد عروسة سدرة', desc: 'مراية مزينة بورود اللؤلؤ البارزة مع اسم سدرة وتاج ذهبي.', image: 'images/IMG-20261225-WA0246.jpg' },
+      { id: 137, category: 'bridal-mirrors', title: 'مراية يد فضية بالكريستال', desc: 'مراية يد أنيقة مرصعة بالكريستال الفضي لإطلالة لامعة.', image: 'images/IMG-20261225-WA0250.jpg' },
+      { id: 138, category: 'bridal-mirrors', title: 'مراية يد عروسة أمينة', desc: 'ظهر مراية فضي لامع مزين بالفصوص والكريستال باسم أمينة.', image: 'images/IMG-20261225-WA0251.jpg' }
     ];
 
     // =========================================================
