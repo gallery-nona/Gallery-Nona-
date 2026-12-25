@@ -1,0 +1,1871 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جاليري نونا | Gallery Nona - هاند ميد وتطريز مخصص</title>
+  <meta name="description" content="معرض أعمال جاليري نونا للهاند ميد والتطريز المخصص: مناديل كتب الكتاب، أطقم الأطفال والمواليد، المكرمية، صواني الخطوبة وبراويز كتب الكتاب، وإكسسوارات العروسة ومرايات اليد." />
+  <meta property="og:title" content="جاليري نونا | Gallery Nona" />
+  <meta property="og:description" content="قطع هاند ميد وتطريز مخصص منفذة يدوياً بكل حب وتفاصيل دقيقة." />
+  <meta property="og:type" content="website" />
+  <link id="site-favicon" rel="icon" type="image/jpeg" href="images/logo.jpg" />
+
+  <!-- Google Fonts: Amiri (headings) & Tajawal (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-cream: #FAF7F2;
+      --bg-card: #FFFFFF;
+      --primary: #C98A82;
+      --primary-dark: #B06F67;
+      --primary-light: #F4E6E4;
+      --sage: #9EB59B;
+      --sage-dark: #6F8B6C;
+      --sage-light: #EEF3ED;
+      --gold: #D4AF7A;
+      --gold-light: #F8F1E4;
+      --text-main: #4A3F3B;
+      --text-muted: #7C6E69;
+      --border-soft: #E9DFD6;
+      --whatsapp: #25D366;
+      --whatsapp-dark: #1DAE54;
+      --facebook: #1877F2;
+      --shadow-sm: 0 4px 16px rgba(74, 63, 59, 0.06);
+      --shadow-md: 0 10px 30px rgba(74, 63, 59, 0.09);
+      --shadow-lg: 0 18px 45px rgba(74, 63, 59, 0.14);
+      --radius-sm: 10px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+      --radius-pill: 999px;
+      --transition: all 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.7;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(201, 138, 130, 0.08) 0%, transparent 32%),
+        radial-gradient(circle at 88% 12%, rgba(158, 181, 155, 0.10) 0%, transparent 30%),
+        radial-gradient(circle at 50% 85%, rgba(212, 175, 122, 0.07) 0%, transparent 35%);
+    }
+
+    h1, h2, h3, .brand-font {
+      font-family: 'Amiri', serif;
+      line-height: 1.35;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: 'Tajawal', sans-serif;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ================= Header ================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+      transition: var(--transition);
+    }
+
+    .site-header.scrolled {
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .header-logo-wrap {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      padding: 2px;
+      background: #fff;
+      flex-shrink: 0;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 10px rgba(212, 175, 122, 0.25);
+    }
+
+    .header-logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .logo-fallback {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-light), var(--gold-light));
+      color: var(--primary-dark);
+      font-family: 'Amiri', serif;
+      font-weight: 700;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      line-height: 1.05;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-title {
+      font-family: 'Amiri', serif;
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--text-main);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-subtitle {
+      font-size: 0.78rem;
+      color: var(--primary-dark);
+      font-weight: 500;
+      letter-spacing: 0.4px;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .header-nav a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .header-nav a:hover {
+      color: var(--primary-dark);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+      border: 1px solid var(--border-soft);
+      background: #fff;
+      color: var(--text-main);
+    }
+
+    .icon-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .icon-btn.whatsapp:hover {
+      background: var(--whatsapp);
+      border-color: var(--whatsapp);
+      color: #fff;
+    }
+
+    .icon-btn.facebook:hover {
+      background: var(--facebook);
+      border-color: var(--facebook);
+      color: #fff;
+    }
+
+    .icon-btn svg {
+      width: 19px;
+      height: 19px;
+      fill: currentColor;
+    }
+
+    /* ================= Hero Section ================= */
+    .hero {
+      padding: 56px 0 42px;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      border: 1px dashed var(--primary);
+      padding: 7px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+
+    .hero-logo-outer {
+      width: 168px;
+      height: 168px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      padding: 7px;
+      background: #fff;
+      border: 2px dashed var(--gold);
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+
+    .hero-logo-outer::after {
+      content: '';
+      position: absolute;
+      inset: -10px;
+      border-radius: 50%;
+      border: 1px solid rgba(201, 138, 130, 0.25);
+      pointer-events: none;
+    }
+
+    .hero-logo-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      background: var(--primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-logo-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 4.6vw, 3.2rem);
+      color: var(--text-main);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .hero-title span {
+      color: var(--primary-dark);
+    }
+
+    .hero-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 14px auto 18px;
+      max-width: 240px;
+      color: var(--gold);
+    }
+
+    .hero-divider::before,
+    .hero-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .hero-desc {
+      max-width: 650px;
+      margin: 0 auto 30px;
+      color: var(--text-muted);
+      font-size: 1.08rem;
+      line-height: 1.85;
+    }
+
+    .hero-buttons {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 28px;
+      border-radius: var(--radius-pill);
+      font-size: 0.98rem;
+      font-weight: 700;
+      transition: var(--transition);
+    }
+
+    .btn svg {
+      width: 19px;
+      height: 19px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 8px 22px rgba(201, 138, 130, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(176, 111, 103, 0.4);
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--text-main);
+      border: 1.5px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.28);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    /* ================= Stats Bar ================= */
+    .stats-section {
+      padding: 20px 0 48px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 22px 18px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stat-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--primary), var(--gold), var(--sage));
+      opacity: 0.7;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .stat-icon {
+      width: 44px;
+      height: 44px;
+      margin: 0 auto 10px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+    }
+
+    .stat-card:nth-child(1) .stat-icon { background: var(--primary-light); color: var(--primary-dark); }
+    .stat-card:nth-child(2) .stat-icon { background: var(--sage-light); color: var(--sage-dark); }
+    .stat-card:nth-child(3) .stat-icon { background: var(--gold-light); color: #9F7B45; }
+    .stat-card:nth-child(4) .stat-icon { background: var(--primary-light); color: var(--primary-dark); }
+
+    .stat-number {
+      font-family: 'Amiri', serif;
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* ================= Gallery Section ================= */
+    .gallery-section {
+      padding: 40px 0 72px;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 660px;
+      margin: 0 auto 30px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      color: var(--sage-dark);
+      background: var(--sage-light);
+      padding: 4px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 3.6vw, 2.5rem);
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* Tabs */
+    .tabs-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      background: #fff;
+      color: var(--text-main);
+      border: 1.5px solid var(--border-soft);
+      font-size: 0.92rem;
+      font-weight: 700;
+      transition: var(--transition);
+      box-shadow: 0 2px 8px rgba(74, 63, 59, 0.04);
+    }
+
+    .tab-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(201, 138, 130, 0.35);
+    }
+
+    .tab-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      height: 22px;
+      padding: 0 7px;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--bg-cream);
+      color: var(--text-muted);
+      transition: var(--transition);
+    }
+
+    .tab-btn.active .tab-count {
+      background: rgba(255, 255, 255, 0.24);
+      color: #fff;
+    }
+
+    .gallery-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+      padding: 0 4px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .gallery-meta strong {
+      color: var(--primary-dark);
+    }
+
+    /* Cards Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 22px;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      animation: fadeInUp 0.38s ease both;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(201, 138, 130, 0.45);
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 4;
+      background: linear-gradient(145deg, var(--primary-light), var(--bg-cream) 55%, var(--sage-light));
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .product-card:hover .card-media img {
+      transform: scale(1.06);
+    }
+
+    .card-media-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      border: 1.5px dashed rgba(201, 138, 130, 0.4);
+      color: var(--text-muted);
+      gap: 8px;
+    }
+
+    .card-media-placeholder .ph-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card-media-placeholder .ph-title {
+      font-family: 'Amiri', serif;
+      font-size: 1.1rem;
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    .card-media-placeholder .ph-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.7);
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .zoom-hint {
+      position: absolute;
+      inset: 0;
+      background: rgba(74, 63, 59, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: var(--transition);
+      pointer-events: none;
+    }
+
+    .zoom-hint span {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-media:hover .zoom-hint {
+      opacity: 1;
+    }
+
+    .card-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 0.76rem;
+      font-weight: 700;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 2px 10px rgba(74, 63, 59, 0.1);
+    }
+
+    .badge-katb-ketab { background: rgba(244, 230, 228, 0.94); color: var(--primary-dark); }
+    .badge-baby-sets { background: rgba(238, 243, 237, 0.94); color: var(--sage-dark); }
+    .badge-macrame { background: rgba(248, 241, 228, 0.94); color: #8F6C36; }
+    .badge-trays-frames { background: rgba(244, 230, 228, 0.94); color: #8A4F48; }
+    .badge-bridal-mirrors { background: rgba(248, 241, 228, 0.94); color: #7C5B3E; }
+
+    .card-body {
+      padding: 16px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 8px;
+    }
+
+    .card-title {
+      font-family: 'Amiri', serif;
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .card-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+      flex: 1;
+    }
+
+    .card-action {
+      margin-top: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-size: 0.9rem;
+      font-weight: 700;
+      transition: var(--transition);
+    }
+
+    .card-action svg {
+      width: 17px;
+      height: 17px;
+      fill: currentColor;
+    }
+
+    .card-action:hover {
+      background: var(--whatsapp);
+      color: #fff;
+    }
+
+    /* ================= Lightbox Modal ================= */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(45, 36, 33, 0.88);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+
+    .lightbox.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .lightbox-dialog {
+      background: var(--bg-cream);
+      border-radius: var(--radius-lg);
+      max-width: 960px;
+      width: 100%;
+      max-height: 92vh;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      transform: scale(0.96);
+      transition: transform 0.25s ease;
+    }
+
+    .lightbox.open .lightbox-dialog {
+      transform: scale(1);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 10;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--text-main);
+      font-size: 1.3rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .lightbox-close:hover {
+      background: var(--primary);
+      color: #fff;
+      transform: rotate(90deg);
+    }
+
+    .lightbox-media-wrap {
+      background: #EFE9E1;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 340px;
+      max-height: 82vh;
+      overflow: hidden;
+    }
+
+    .lightbox-media-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      max-height: 82vh;
+    }
+
+    .lightbox-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.88);
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .lightbox-nav:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .lightbox-prev { right: 12px; }
+    .lightbox-next { left: 12px; }
+
+    .lightbox-info {
+      padding: 34px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+      background: #fff;
+    }
+
+    .lightbox-counter {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .lightbox-badge {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 5px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+      font-weight: 700;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+    }
+
+    .lightbox-title {
+      font-family: 'Amiri', serif;
+      font-size: 1.75rem;
+      color: var(--text-main);
+    }
+
+    .lightbox-desc {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      line-height: 1.8;
+    }
+
+    .lightbox-hint {
+      font-size: 0.85rem;
+      color: var(--sage-dark);
+      background: var(--sage-light);
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      border-right: 3px solid var(--sage);
+    }
+
+    /* ================= Contact Section ================= */
+    .contact-section {
+      padding: 20px 0 80px;
+    }
+
+    .contact-card {
+      background: linear-gradient(135deg, #FFFFFF 0%, var(--primary-light) 100%);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 46px 32px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-card::before {
+      content: '✦';
+      position: absolute;
+      top: 18px;
+      right: 26px;
+      font-size: 1.8rem;
+      color: var(--gold);
+      opacity: 0.5;
+    }
+
+    .contact-card::after {
+      content: '✦';
+      position: absolute;
+      bottom: 18px;
+      left: 26px;
+      font-size: 1.8rem;
+      color: var(--sage);
+      opacity: 0.6;
+    }
+
+    .contact-title {
+      font-size: clamp(1.8rem, 3.4vw, 2.35rem);
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    .contact-desc {
+      max-width: 600px;
+      margin: 0 auto 28px;
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .contact-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: #fff;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-pill);
+      padding: 12px 24px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .contact-pill:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .contact-pill .cp-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .contact-pill.wa .cp-icon { background: var(--whatsapp); }
+    .contact-pill.fb .cp-icon { background: var(--facebook); }
+
+    .contact-pill .cp-icon svg {
+      width: 19px;
+      height: 19px;
+      fill: currentColor;
+    }
+
+    .contact-pill .cp-text {
+      text-align: right;
+      line-height: 1.3;
+    }
+
+    .contact-pill .cp-label {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .contact-pill .cp-value {
+      display: block;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    /* ================= Footer ================= */
+    .site-footer {
+      background: #F2EBE3;
+      border-top: 1px solid var(--border-soft);
+      padding: 32px 0;
+      text-align: center;
+    }
+
+    .footer-brand {
+      font-family: 'Amiri', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .footer-note {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .footer-socials {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .footer-copy {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* ================= Floating WhatsApp ================= */
+    .floating-wa {
+      position: fixed;
+      bottom: 22px;
+      left: 22px;
+      z-index: 90;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--whatsapp);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 26px rgba(37, 211, 102, 0.42);
+      transition: var(--transition);
+    }
+
+    .floating-wa::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2px solid var(--whatsapp);
+      animation: pulseRing 2.2s infinite;
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.7; }
+      100% { transform: scale(1.45); opacity: 0; }
+    }
+
+    .floating-wa:hover {
+      background: var(--whatsapp-dark);
+      transform: scale(1.08);
+    }
+
+    .floating-wa svg {
+      width: 28px;
+      height: 28px;
+      fill: currentColor;
+    }
+
+    .floating-wa-tooltip {
+      position: absolute;
+      right: 68px;
+      background: var(--text-main);
+      color: #fff;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+      font-weight: 700;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(6px);
+      pointer-events: none;
+      transition: var(--transition);
+    }
+
+    .floating-wa:hover .floating-wa-tooltip {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* ================= Responsive ================= */
+    @media (max-width: 920px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .header-nav {
+        display: none;
+      }
+
+      .lightbox-dialog {
+        grid-template-columns: 1fr;
+        max-height: 92vh;
+        overflow-y: auto;
+      }
+
+      .lightbox-media-wrap {
+        min-height: 260px;
+        max-height: 52vh;
+      }
+
+      .lightbox-info {
+        padding: 22px 20px 26px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .container {
+        padding: 0 14px;
+      }
+
+      .brand-title {
+        font-size: 1.12rem;
+      }
+
+      .brand-subtitle {
+        font-size: 0.72rem;
+      }
+
+      .hero {
+        padding: 36px 0 28px;
+      }
+
+      .hero-logo-outer {
+        width: 136px;
+        height: 136px;
+      }
+
+      .stats-grid {
+        gap: 12px;
+      }
+
+      .stat-card {
+        padding: 16px 12px;
+      }
+
+      .stat-number {
+        font-size: 1.55rem;
+      }
+
+      .tabs-wrapper {
+        gap: 8px;
+      }
+
+      .tab-btn {
+        padding: 8px 13px;
+        font-size: 0.84rem;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 12px;
+      }
+
+      .card-body {
+        padding: 12px 12px 14px;
+      }
+
+      .card-title {
+        font-size: 1.05rem;
+      }
+
+      .card-desc {
+        font-size: 0.82rem;
+      }
+
+      .card-action {
+        font-size: 0.82rem;
+        padding: 8px 10px;
+      }
+
+      .contact-card {
+        padding: 32px 18px;
+      }
+
+      .floating-wa {
+        width: 52px;
+        height: 52px;
+        bottom: 16px;
+        left: 16px;
+      }
+
+      .floating-wa-tooltip {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="جاليري نونا - الصفحة الرئيسية">
+        <div class="header-logo-wrap" id="headerLogoWrap">
+          <img id="headerLogoImg" src="images/logo.jpg" alt="شعار جاليري نونا" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">جاليري نونا | Gallery Nona</span>
+          <span class="brand-subtitle">هاند ميد وتطريز مخصص بكل حب</span>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="التنقل الرئيسي">
+        <a href="#top">الرئيسية</a>
+        <a href="#stats">ليه جاليري نونا</a>
+        <a href="#gallery">معرض الأعمال</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="icon-btn facebook" href="https://www.facebook.com/share/1GKpAvmwSw/" target="_blank" rel="noopener noreferrer" aria-label="صفحة جاليري نونا على فيسبوك" title="فيسبوك">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+        </a>
+        <a class="icon-btn whatsapp" href="https://wa.me/201103299836" target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا على واتساب" title="واتساب">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.93 9.93 0 0 0-8.48 15.11L2 22l5.04-1.32A9.96 9.96 0 1 0 12.04 2zm5.82 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.15.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge">✦ هاند ميد وتطريز مخصص حسب الطلب ✦</div>
+
+        <div class="hero-logo-outer">
+          <div class="hero-logo-inner" id="heroLogoWrap">
+            <img id="heroLogoImg" src="images/logo.jpg" alt="لوجو جاليري نونا Gallery Nona" />
+          </div>
+        </div>
+
+        <h1 class="hero-title">أهلاً بكم في <span>جاليري نونا</span></h1>
+
+        <div class="hero-divider" aria-hidden="true">✿</div>
+
+        <p class="hero-desc">
+          نصنع لكِ قطعاً فنية منفذة يدوياً بكل حب ودقة لتوثّق أجمل لحظاتكِ:
+          مناديل كتب الكتاب، أطقم الأطفال والمواليد، المكرمية وديكور الغرف،
+          صواني الخطوبة وبراويز كتب الكتاب، وإكسسوارات العروسة ومرايات اليد.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="btn btn-whatsapp" href="https://wa.me/201103299836?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%AC%D8%A7%D9%84%D9%8A%D8%B1%D9%8A%20%D9%86%D9%88%D9%86%D8%A7" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.93 9.93 0 0 0-8.48 15.11L2 22l5.04-1.32A9.96 9.96 0 1 0 12.04 2zm5.82 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.15.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+            تواصلي معنا عبر واتساب
+          </a>
+          <a class="btn btn-outline" href="#gallery">
+            استعراض المعرض
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-section" id="stats" aria-label="إحصائيات جاليري نونا">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon" aria-hidden="true">🧵</div>
+            <div class="stat-number">+79</div>
+            <div class="stat-label">عمل منفذ يدوياً</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon" aria-hidden="true">📂</div>
+            <div class="stat-number">5</div>
+            <div class="stat-label">أقسام مخصصة</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon" aria-hidden="true">💝</div>
+            <div class="stat-number">100%</div>
+            <div class="stat-label">تنفيذ حسب الطلب</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon" aria-hidden="true">✦</div>
+            <div class="stat-number">عالية</div>
+            <div class="stat-label">جودة وتفاصيل دقيقة</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">معرض الأعمال</span>
+          <h2 class="section-title">اختاري التصميم اللي يعبر عنكِ</h2>
+          <p class="section-subtitle">
+            تصفحي جميع الأقسام أو اختاري القسم المناسب، واضغطي على أي صورة للتكبير أو للطلب المباشر عبر واتساب.
+          </p>
+        </div>
+
+        <!-- Filter Tabs (Rendered by JS) -->
+        <div class="tabs-wrapper" id="galleryTabs" role="tablist" aria-label="أقسام المعرض"></div>
+
+        <!-- Active Filter Meta -->
+        <div class="gallery-meta" id="galleryMeta"></div>
+
+        <!-- Gallery Grid (Rendered by JS) -->
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <h2 class="contact-title">جاهزة ننفّذ لكِ قطعتكِ المميزة؟</h2>
+          <p class="contact-desc">
+            ابعتيلنا رسالة على واتساب أو فيسبوك بتفاصيل التصميم أو الألوان أو الأسماء والتواريخ اللي حاباها، وهنساعدك تختاري أنسب شكل لمناسبتكِ.
+          </p>
+
+          <div class="contact-links">
+            <a class="contact-pill wa" href="https://wa.me/201103299836?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%85%D8%AE%D8%B5%D8%B5%20%D9%85%D9%86%20%D8%AC%D8%A7%D9%84%D9%8A%D8%B1%D9%8A%20%D9%86%D9%88%D9%86%D8%A7" target="_blank" rel="noopener noreferrer">
+              <span class="cp-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12.04 2a9.93 9.93 0 0 0-8.48 15.11L2 22l5.04-1.32A9.96 9.96 0 1 0 12.04 2zm5.82 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.15.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+              </span>
+              <span class="cp-text">
+                <span class="cp-label">واتساب للطلب والاستفسار</span>
+                <span class="cp-value" dir="ltr">01103299836</span>
+              </span>
+            </a>
+
+            <a class="contact-pill fb" href="https://www.facebook.com/share/1GKpAvmwSw/" target="_blank" rel="noopener noreferrer">
+              <span class="cp-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+              </span>
+              <span class="cp-text">
+                <span class="cp-label">تابعينا على</span>
+                <span class="cp-value">صفحة جاليري نونا على فيسبوك</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand">جاليري نونا | Gallery Nona</div>
+      <p class="footer-note">هاند ميد وتطريز مخصص منفّذ يدوياً بكل حب وتفاصيل دقيقة</p>
+      <div class="footer-socials">
+        <a class="icon-btn facebook" href="https://www.facebook.com/share/1GKpAvmwSw/" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+        </a>
+        <a class="icon-btn whatsapp" href="https://wa.me/201103299836" target="_blank" rel="noopener noreferrer" aria-label="واتساب">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.93 9.93 0 0 0-8.48 15.11L2 22l5.04-1.32A9.96 9.96 0 1 0 12.04 2zm5.82 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.15.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+        </a>
+      </div>
+      <div class="footer-copy">© 2026 جاليري نونا | Gallery Nona — جميع الحقوق محفوظة</div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="floating-wa" href="https://wa.me/201103299836?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%AC%D8%A7%D9%84%D9%8A%D8%B1%D9%8A%20%D9%86%D9%88%D9%86%D8%A7" target="_blank" rel="noopener noreferrer" aria-label="تواصل واتساب سريع">
+    <span class="floating-wa-tooltip">اطلبي الآن عبر واتساب</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.93 9.93 0 0 0-8.48 15.11L2 22l5.04-1.32A9.96 9.96 0 1 0 12.04 2zm5.82 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.15.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+  </a>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="إغلاق">×</button>
+
+      <div class="lightbox-media-wrap" id="lightboxMediaWrap">
+        <img id="lightboxImg" src="" alt="" />
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="الصورة السابقة">›</button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="الصورة التالية">‹</button>
+      </div>
+
+      <div class="lightbox-info">
+        <div class="lightbox-counter" id="lightboxCounter"></div>
+        <span class="lightbox-badge" id="lightboxBadge"></span>
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <p class="lightbox-desc" id="lightboxDesc"></p>
+        <div class="lightbox-hint">
+          يمكن تنفيذ هذا التصميم بالألوان والأسماء والتواريخ المطلوبة حسب ذوقكِ.
+        </div>
+        <a class="btn btn-whatsapp" id="lightboxWaBtn" href="https://wa.me/201103299836" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.93 9.93 0 0 0-8.48 15.11L2 22l5.04-1.32A9.96 9.96 0 1 0 12.04 2zm5.82 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.15.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+          اطلبي هذه القطعة عبر واتساب
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================
+    // إعدادات الموقع وبيانات التواصل
+    // =========================================================
+    const SITE_CONFIG = {
+      whatsappNumber: '201103299836',
+      facebookUrl: 'https://www.facebook.com/share/1GKpAvmwSw/',
+      logoPath: 'images/logo.jpg'
+    };
+
+    // =========================================================
+    // الأقسام الخمسة المعتمدة (إجمالي 79 قطعة)
+    // =========================================================
+    const CATEGORIES = [
+      { id: 'all',            label: 'الكل',                           icon: '✦',  badgeClass: '' },
+      { id: 'katb-ketab',     label: 'مناديل كتب الكتاب',              icon: '💍', badgeClass: 'badge-katb-ketab' },
+      { id: 'baby-sets',      label: 'أطقم الأطفال والمواليد',         icon: '🧸', badgeClass: 'badge-baby-sets' },
+      { id: 'macrame',        label: 'المكرمية وديكور الغرف',          icon: '🌿', badgeClass: 'badge-macrame' },
+      { id: 'trays-frames',   label: 'صواني خطوبة وبراويز كتب كتاب',   icon: '🖼️', badgeClass: 'badge-trays-frames' },
+      { id: 'bridal-mirrors', label: 'إكسسوارات العروسة ومرايات اليد', icon: '🪞', badgeClass: 'badge-bridal-mirrors' }
+    ];
+
+    const CATEGORY_MAP = CATEGORIES.reduce((acc, cat) => {
+      acc[cat.id] = cat;
+      return acc;
+    }, {});
+
+    // =========================================================
+    // مصفوفة المنتجات (79 عنصر جاهز لربط أسماء الصور الفعلية)
+    // بعد رفع الصور داخل الريبو أو مجلد images/ سيتم استبدال image بالاسم الفعلي
+    // =========================================================
+    const products = [
+      // 1) مناديل كتب الكتاب (17 قطعة)
+      { id: 1,  category: 'katb-ketab', title: 'منديل كتب كتاب تطريز كلاسيكي #1',  desc: 'منديل كتب كتاب بتطريز يدوي أنيق مع إمكانية إضافة الأسماء والتاريخ.',  image: 'images/katb-ketab-01.jpg' },
+      { id: 2,  category: 'katb-ketab', title: 'منديل كتب كتاب تطريز ورود #2',     desc: 'تصميم رقيق بتفاصيل زهور مطرزة يدوياً وتنسيق ألوان هادئ.',           image: 'images/katb-ketab-02.jpg' },
+      { id: 3,  category: 'katb-ketab', title: 'منديل كتب كتاب دانتيل ناعم #3',    desc: 'لمسة دانتيل راقية مع تطريز أسماء العروسين بخيوط حريرية.',           image: 'images/katb-ketab-03.jpg' },
+      { id: 4,  category: 'katb-ketab', title: 'منديل كتب كتاب إطار ذهبي #4',      desc: 'تطريز فاخر بدرجات الذهبي والكريمي يناسب أجواء كتب الكتاب المميزة.',  image: 'images/katb-ketab-04.jpg' },
+      { id: 5,  category: 'katb-ketab', title: 'منديل كتب كتاب مخصص بالأسماء #5',  desc: 'تنفيذ خاص حسب الطلب بتصميم خط عربي متقن وتفاصيل دقيقة.',           image: 'images/katb-ketab-05.jpg' },
+      { id: 6,  category: 'katb-ketab', title: 'منديل كتب كتاب باستيل هادئ #6',    desc: 'درجات الباستيل الناعمة مع غرز تطريز متقنة وحواف أنيقة.',            image: 'images/katb-ketab-06.jpg' },
+      { id: 7,  category: 'katb-ketab', title: 'منديل كتب كتاب إكليل زهور #7',     desc: 'إكليل ورد مطرز يدوياً يحيط بأسماء العروسين وتاريخ اليوم.',          image: 'images/katb-ketab-07.jpg' },
+      { id: 8,  category: 'katb-ketab', title: 'منديل كتب كتاب فينتاج رقيق #8',    desc: 'ستايل فينتاج ناعم مناسب للتصوير التذكاري ويحتفظ برونقه دائماً.',    image: 'images/katb-ketab-08.jpg' },
+      { id: 9,  category: 'katb-ketab', title: 'منديل كتب كتاب خيوط لؤلؤي #9',     desc: 'تفاصيل مطرزة بلمسة لؤلؤية تضيف فخامة وأناقة للمنديل.',              image: 'images/katb-ketab-09.jpg' },
+      { id: 10, category: 'katb-ketab', title: 'منديل كتب كتاب تطريز بسيط #10',    desc: 'تصميم مينيمال أنيق لعشاق البساطة والرقي في التفاصيل.',              image: 'images/katb-ketab-10.jpg' },
+      { id: 11, category: 'katb-ketab', title: 'منديل كتب كتاب بورد بارز #11',     desc: 'ورود مطرزة بشكل بارز يمنح القطعة عمقاً جمالياً مميزاً.',           image: 'images/katb-ketab-11.jpg' },
+      { id: 12, category: 'katb-ketab', title: 'منديل كتب كتاب خط عربي #12',       desc: 'تطريز دقيق للأسماء بالخط العربي الأصيل مع زخرفة جانبية ناعمة.',     image: 'images/katb-ketab-12.jpg' },
+      { id: 13, category: 'katb-ketab', title: 'منديل كتب كتاب أبيض وكافيه #13',   desc: 'تناغم لوني دافئ بين الأبيض والكافيه والذهبي لإطلالة راقية.',        image: 'images/katb-ketab-13.jpg' },
+      { id: 14, category: 'katb-ketab', title: 'منديل كتب كتاب وردي هادئ #14',     desc: 'لمسات وردي باستيل متناغمة مع حواف دانتيل فاخرة.',                   image: 'images/katb-ketab-14.jpg' },
+      { id: 15, category: 'katb-ketab', title: 'منديل كتب كتاب تذكاري خاص #15',    desc: 'قطعة تذكارية منفذة يدوياً لتوثيق أجمل يوم بتفاصيل لا تُنسى.',       image: 'images/katb-ketab-15.jpg' },
+      { id: 16, category: 'katb-ketab', title: 'منديل كتب كتاب أوراق شجر #16',     desc: 'زخرفة أغصان وأوراق شجر ناعمة تضفي طابعاً طبيعياً دافئاً.',         image: 'images/katb-ketab-16.jpg' },
+      { id: 17, category: 'katb-ketab', title: 'منديل كتب كتاب تصميم ملكي #17',    desc: 'تطريز متكامل بغرز دقيقة يليق بذكريات كتب الكتاب الراقية.',          image: 'images/katb-ketab-17.jpg' },
+
+      // 2) أطقم الأطفال والمواليد (35 قطعة)
+      { id: 18, category: 'baby-sets', title: 'طقم مواليد مطرز بالاسم #1',   desc: 'طقم استقبال مولود ناعم مطرز بالاسم حسب الطلب بتفاصيل رقيقة.',     image: 'images/baby-sets-01.jpg' },
+      { id: 19, category: 'baby-sets', title: 'طقم مواليد تطريز يدوي #2',    desc: 'خامات لطيفة على بشرة الطفل مع تطريز يدوي أنيق ومتقن.',           image: 'images/baby-sets-02.jpg' },
+      { id: 20, category: 'baby-sets', title: 'طقم سبوع مخصص #3',            desc: 'تصميم مميز لحفلات السبوع والاستقبال مع تنسيق ألوان هادئ.',       image: 'images/baby-sets-03.jpg' },
+      { id: 21, category: 'baby-sets', title: 'طقم أطفال رسومات لطيفة #4',   desc: 'تطريز رسومات طفولية مبهجة تمنح القطعة طابعاً دافئاً ومميزاً.',  image: 'images/baby-sets-04.jpg' },
+      { id: 22, category: 'baby-sets', title: 'طقم مواليد باستيل #5',        desc: 'درجات باستيل ناعمة تناسب المواليد مع إمكانية اختيار الألوان.',   image: 'images/baby-sets-05.jpg' },
+      { id: 23, category: 'baby-sets', title: 'طقم بيبي مطرز #6',            desc: 'قطعة هاند ميد مثالية كهدية استقبال راقية ومختلفة.',              image: 'images/baby-sets-06.jpg' },
+      { id: 24, category: 'baby-sets', title: 'طقم مولودة وردي ناعم #7',     desc: 'تفاصيل وردية ناعمة وتطريز دقيق يضفي لمسة رقيقة للمولودة.',       image: 'images/baby-sets-07.jpg' },
+      { id: 25, category: 'baby-sets', title: 'طقم مولود ألوان هادئة #8',    desc: 'تنسيق متوازن وألوان دافئة منفذة يدوياً بعناية فائقة.',           image: 'images/baby-sets-08.jpg' },
+      { id: 26, category: 'baby-sets', title: 'طقم استقبال بيبي #9',         desc: 'تصميم أنيق لتجهيزات المستشفى والاستقبال بتفاصيل مخصصة.',         image: 'images/baby-sets-09.jpg' },
+      { id: 27, category: 'baby-sets', title: 'طقم أطفال تطريز خاص #10',     desc: 'تطريز الاسم أو التاريخ حسب الرغبة بخيوط عالية الجودة.',          image: 'images/baby-sets-10.jpg' },
+      { id: 28, category: 'baby-sets', title: 'طقم مواليد كلاسيك #11',       desc: 'طابع كلاسيكي هادئ يجمع بين النعومة والشياكة في التنفيذ.',        image: 'images/baby-sets-11.jpg' },
+      { id: 29, category: 'baby-sets', title: 'طقم بيبي دافئ ومريح #12',     desc: 'خامة مريحة مع تطريز ناعم لا يسبب أي إزعاج للطفل.',               image: 'images/baby-sets-12.jpg' },
+      { id: 30, category: 'baby-sets', title: 'طقم هدية مولود #13',          desc: 'اختيار مثالي لهدية مولود جديدة بتفاصيل مخصصة باسم الطفل.',       image: 'images/baby-sets-13.jpg' },
+      { id: 31, category: 'baby-sets', title: 'طقم مواليد بالاسم والتاريخ #14', desc: 'توثيق اسم وتاريخ ميلاد طفلكِ بتطريز يدوي يدوم كذكرى جميلة.',  image: 'images/baby-sets-14.jpg' },
+      { id: 32, category: 'baby-sets', title: 'طقم أطفال ناعم #15',          desc: 'ألوان هادئة وخياطة نظيفة تعكس دقة العمل اليدوي.',                image: 'images/baby-sets-15.jpg' },
+      { id: 33, category: 'baby-sets', title: 'طقم استقبال مميز #16',        desc: 'تصميم متكامل يضيف لمسة جمال وأناقة لإطلالة المولود.',            image: 'images/baby-sets-16.jpg' },
+      { id: 34, category: 'baby-sets', title: 'طقم بيبي تطريز زهور #17',     desc: 'زخرفة زهور صغيرة ناعمة مع اسم الطفل في المنتصف.',                image: 'images/baby-sets-17.jpg' },
+      { id: 35, category: 'baby-sets', title: 'طقم مواليد كريمي #18',        desc: 'لون كريمي أنيق يليق بالبنات والأولاد بتفاصيل راقية.',            image: 'images/baby-sets-18.jpg' },
+      { id: 36, category: 'baby-sets', title: 'طقم أطفال مخصص #19',          desc: 'تنفيذ خاص بالكامل حسب المقاس والألوان المطلوبة.',                image: 'images/baby-sets-19.jpg' },
+      { id: 37, category: 'baby-sets', title: 'طقم مولود بتفاصيل دقيقة #20', desc: 'غرز تطريز متقنة وتوزيع لوني هادئ ومريح للعين.',                 image: 'images/baby-sets-20.jpg' },
+      { id: 38, category: 'baby-sets', title: 'طقم سبوع أنيق #21',           desc: 'إطلالة لطيفة ومميزة لطفلكِ في يوم السبوع والتصوير.',             image: 'images/baby-sets-21.jpg' },
+      { id: 39, category: 'baby-sets', title: 'طقم بيبي هاند ميد #22',       desc: 'مصنوع يدوياً بكل حب ليناسب أجمل بدايات طفلكِ.',                  image: 'images/baby-sets-22.jpg' },
+      { id: 40, category: 'baby-sets', title: 'طقم مواليد أخضر باستيل #23',  desc: 'تناغم لطيف مع الأخضر الباستيل والكريمي لإطلالة عصرية.',          image: 'images/baby-sets-23.jpg' },
+      { id: 41, category: 'baby-sets', title: 'طقم أطفال تذكاري #24',        desc: 'قطعة لطيفة يمكن الاحتفاظ بها كذكرى مميزة لمرحلة الطفولة.',       image: 'images/baby-sets-24.jpg' },
+      { id: 42, category: 'baby-sets', title: 'طقم مولود ناعم #25',          desc: 'تصميم خفيف وأنيق بخامات مريحة وتطريز واضح.',                     image: 'images/baby-sets-25.jpg' },
+      { id: 43, category: 'baby-sets', title: 'طقم استقبال راقي #26',        desc: 'تنسيق متقن يجمع بين البساطة والفخامة في آنٍ واحد.',              image: 'images/baby-sets-26.jpg' },
+      { id: 44, category: 'baby-sets', title: 'طقم بيبي مطرز باسم #27',      desc: 'إضافة اسم طفلكِ بتطريز ناعم ومتين يحافظ على شكله.',              image: 'images/baby-sets-27.jpg' },
+      { id: 45, category: 'baby-sets', title: 'طقم مواليد مودرن #28',        desc: 'تصميم عصري هادئ مناسب لجلسات التصوير والاستقبال.',               image: 'images/baby-sets-28.jpg' },
+      { id: 46, category: 'baby-sets', title: 'طقم أطفال بألوان دافئة #29',  desc: 'درجات دافئة متناسقة منفذة بعناية عالية في كل تفصيلة.',           image: 'images/baby-sets-29.jpg' },
+      { id: 47, category: 'baby-sets', title: 'طقم مولود فريد #30',          desc: 'كل قطعة تُنفّذ يدوياً لتكون فريدة ومخصصة لطفلكِ.',              image: 'images/baby-sets-30.jpg' },
+      { id: 48, category: 'baby-sets', title: 'طقم بيبي رقيق #31',           desc: 'لمسات هادئة تعبّر عن براءة وجمال مرحلة المواليد.',               image: 'images/baby-sets-31.jpg' },
+      { id: 49, category: 'baby-sets', title: 'طقم استقبال كامل #32',        desc: 'تنسيق أنيق وجاهز ليكون هدية فاخرة أو تجهيزاً مميزاً.',          image: 'images/baby-sets-32.jpg' },
+      { id: 50, category: 'baby-sets', title: 'طقم مواليد بتطريز مخصص #33',  desc: 'اختاري الشكل والخط والألوان وهننفذهالك بأعلى جودة.',             image: 'images/baby-sets-33.jpg' },
+      { id: 51, category: 'baby-sets', title: 'طقم أطفال لطيف #34',          desc: 'تصميم محبب وتفاصيل متقنة تناسب الاستخدام والتصوير.',             image: 'images/baby-sets-34.jpg' },
+      { id: 52, category: 'baby-sets', title: 'طقم مواليد جاليري نونا #35',  desc: 'لمسة جاليري نونا الخاصة في التطريز والتشطيب النهائي.',           image: 'images/baby-sets-35.jpg' },
+
+      // 3) المكرمية وديكور الغرف (6 قطع)
+      { id: 53, category: 'macrame', title: 'مكرمية ديكور حائط #1',    desc: 'مكرمية يدوية بخيوط قطنية ناعمة تضفي دفئاً على ديكور الغرفة.',        image: 'images/macrame-01.jpg' },
+      { id: 54, category: 'macrame', title: 'مكرمية بتصميم بوهو #2',   desc: 'قطعة ديكور بوهيمية أنيقة منفذة بعُقد متقنة وألوان طبيعية.',          image: 'images/macrame-02.jpg' },
+      { id: 55, category: 'macrame', title: 'مكرمية لغرف الأطفال #3',  desc: 'ديكور لطيف وهادئ مناسب لغرف الأطفال والبيبي بتفاصيل ناعمة.',         image: 'images/macrame-03.jpg' },
+      { id: 56, category: 'macrame', title: 'مكرمية معلقة أنيقة #4',   desc: 'تصميم يدوي متوازن يمنح الحائط لمسة فنية راقية ودافئة.',              image: 'images/macrame-04.jpg' },
+      { id: 57, category: 'macrame', title: 'ديكور مكرمية مخصص #5',    desc: 'إمكانية تنفيذ المقاس واللون المناسبين لمساحة غرفتكِ.',               image: 'images/macrame-05.jpg' },
+      { id: 58, category: 'macrame', title: 'قطعة مكرمية فاخرة #6',    desc: 'تشطيب يدوي دقيق بخامات قطنية عالية الجودة تدوم طويلاً.',             image: 'images/macrame-06.jpg' },
+
+      // 4) صواني خطوبة وبراويز كتب كتاب (9 قطع)
+      { id: 59, category: 'trays-frames', title: 'صينية خطوبة مخصصة #1',       desc: 'صينية خطوبة أنيقة بتنسيق خاص وتفاصيل راقية تناسب يومكِ المميز.',    image: 'images/trays-frames-01.jpg' },
+      { id: 60, category: 'trays-frames', title: 'برواز كتب كتاب تذكاري #2',   desc: 'برواز أنيق يوثق أسماء العروسين والتاريخ ليبقى ذكرى جميلة.',         image: 'images/trays-frames-02.jpg' },
+      { id: 61, category: 'trays-frames', title: 'صينية خطوبة لمسة ذهبية #3',  desc: 'تنسيق فاخر بلمسات ذهبية هادئة تبرز جمال الخواتم والدبل.',           image: 'images/trays-frames-03.jpg' },
+      { id: 62, category: 'trays-frames', title: 'برواز مطرز يدوياً #4',       desc: 'طارة أو برواز مطرز يدوياً بدقة عالية لإهداء أو ديكور مميز.',        image: 'images/trays-frames-04.jpg' },
+      { id: 63, category: 'trays-frames', title: 'صينية شبكة رقيقة #5',        desc: 'تصميم ناعم ومنسّق يعكس ذوقاً راقياً في تقديم الشبكة والهدايا.',     image: 'images/trays-frames-05.jpg' },
+      { id: 64, category: 'trays-frames', title: 'برواز كتب كتاب بالاسم #6',   desc: 'تخصيص كامل للأسماء والألوان والتاريخ بما يناسب ديكور الحفل.',       image: 'images/trays-frames-06.jpg' },
+      { id: 65, category: 'trays-frames', title: 'صينية خطوبة بورد ناعم #7',   desc: 'تنسيق ورود رقيقة مع قاعدة فاخرة لإطلالة ساحرة في الصور.',           image: 'images/trays-frames-07.jpg' },
+      { id: 66, category: 'trays-frames', title: 'برواز ذكرى زواج #8',         desc: 'هدية راقية ومميزة لتوثيق أجمل المناسبات والذكريات الخاصة.',         image: 'images/trays-frames-08.jpg' },
+      { id: 67, category: 'trays-frames', title: 'طقم صينية وبرواز خطوبة #9',  desc: 'تناغم متكامل بين الألوان والزخارف لإطلالة متناسقة وفاخرة.',         image: 'images/trays-frames-09.jpg' },
+
+      // 5) إكسسوارات العروسة ومرايات اليد (12 قطعة)
+      { id: 68, category: 'bridal-mirrors', title: 'مراية يد عروسة مطرزة #1',      desc: 'مراية يد أنيقة بتفاصيل مطرزة تزين إطلالة العروسة وجلسة التصوير.',   image: 'images/bridal-mirrors-01.jpg' },
+      { id: 69, category: 'bridal-mirrors', title: 'إكسسوار عروسة هاند ميد #2',     desc: 'قطعة منفذة يدوياً برقي لتكمل تجهيزات العروسة بأسلوب فريد.',         image: 'images/bridal-mirrors-02.jpg' },
+      { id: 70, category: 'bridal-mirrors', title: 'مراية يد بلمسة لؤلؤ #3',        desc: 'زخرفة لؤلؤية ناعمة تضيف إشراقة وفخامة لمراية اليد.',                image: 'images/bridal-mirrors-03.jpg' },
+      { id: 71, category: 'bridal-mirrors', title: 'مراية عروسة مخصصة بالاسم #4',   desc: 'إمكانية تنفيذ الاسم أو الحروف الأولى لتكون قطعة شخصية مميزة.',      image: 'images/bridal-mirrors-04.jpg' },
+      { id: 72, category: 'bridal-mirrors', title: 'إكسسوار زفاف ناعم #5',          desc: 'تفاصيل دقيقة وخامات مختارة بعناية لإطلالة ناعمة ومتناسقة.',         image: 'images/bridal-mirrors-05.jpg' },
+      { id: 73, category: 'bridal-mirrors', title: 'مراية يد كلاسيكية #6',         desc: 'تصميم كلاسيكي أنيق مناسب لإهداء العروسة أو تجهيزات الفرح.',         image: 'images/bridal-mirrors-06.jpg' },
+      { id: 74, category: 'bridal-mirrors', title: 'مراية يد دانتيل وورد #7',       desc: 'مزيج رقيق بين الدانتيل والورود الناعمة لمظهر رومانسي راقي.',        image: 'images/bridal-mirrors-07.jpg' },
+      { id: 75, category: 'bridal-mirrors', title: 'قطعة عروسة تذكارية #8',         desc: 'تصميم مميز يحتفظ بجماله كذكرى رقيقة ليوم الفرح.',                   image: 'images/bridal-mirrors-08.jpg' },
+      { id: 76, category: 'bridal-mirrors', title: 'مراية يد إطار ذهبي #9',         desc: 'لمسات ذهبية هادئة تمنح المراية طابعاً فاخراً ومميزاً.',             image: 'images/bridal-mirrors-09.jpg' },
+      { id: 77, category: 'bridal-mirrors', title: 'إكسسوار عروسة باستيل #10',      desc: 'ألوان باستيل هادئة متناغمة مع هوية جاليري نونا الرقيقة.',           image: 'images/bridal-mirrors-10.jpg' },
+      { id: 78, category: 'bridal-mirrors', title: 'مراية يد فينتاج أنيقة #11',     desc: 'طابع فينتاج كلاسيكي يبرز جمال التفاصيل اليدوية المتقنة.',           image: 'images/bridal-mirrors-11.jpg' },
+      { id: 79, category: 'bridal-mirrors', title: 'طقم إكسسوار عروسة مخصص #12',    desc: 'تنفيذ يدوي حسب الطلب ليناسب ذوقكِ وألوان يومكِ السعيد.',           image: 'images/bridal-mirrors-12.jpg' }
+    ];
+
+    // =========================================================
+    // متغيرات الحالة
+    // =========================================================
+    let activeCategory = 'all';
+    let filteredProducts = [...products];
+    let currentLightboxIndex = 0;
+
+    // عناصر DOM
+    const tabsEl = document.getElementById('galleryTabs');
+    const metaEl = document.getElementById('galleryMeta');
+    const gridEl = document.getElementById('galleryGrid');
+    const headerEl = document.getElementById('siteHeader');
+
+    const lightboxEl = document.getElementById('lightbox');
+    const lightboxCloseEl = document.getElementById('lightboxClose');
+    const lightboxPrevEl = document.getElementById('lightboxPrev');
+    const lightboxNextEl = document.getElementById('lightboxNext');
+    const lightboxMediaWrapEl = document.getElementById('lightboxMediaWrap');
+    const lightboxCounterEl = document.getElementById('lightboxCounter');
+    const lightboxBadgeEl = document.getElementById('lightboxBadge');
+    const lightboxTitleEl = document.getElementById('lightboxTitle');
+    const lightboxDescEl = document.getElementById('lightboxDesc');
+    const lightboxWaBtnEl = document.getElementById('lightboxWaBtn');
+
+    // =========================================================
+    // دوال مساعدة
+    // =========================================================
+    function buildWhatsAppUrl(product) {
+      const catLabel = CATEGORY_MAP[product.category]?.label || '';
+      const message = `السلام عليكم، عايزة أستفسر عن "${product.title}" من قسم (${catLabel}) في جاليري نونا.`;
+      return `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+    }
+
+    function getCategoryCount(catId) {
+      if (catId === 'all') return products.length;
+      return products.filter(p => p.category === catId).length;
+    }
+
+    function createPlaceholderEl(product, large = false) {
+      const cat = CATEGORY_MAP[product.category] || { icon: '✦', label: '' };
+      const wrap = document.createElement('div');
+      wrap.className = 'card-media-placeholder';
+      wrap.innerHTML = `
+        <div class="ph-icon" aria-hidden="true">${cat.icon}</div>
+        <div class="ph-title">${large ? product.title : 'جاليري نونا'}</div>
+        <div class="ph-note">${large ? 'سيتم عرض الصورة فور رفعها' : cat.label}</div>
+      `;
+      return wrap;
+    }
+
+    function applyLogoFallback(containerEl, imgEl, isHero = false) {
+      imgEl.addEventListener('error', () => {
+        if (!containerEl.querySelector('.logo-fallback')) {
+          imgEl.remove();
+          const fb = document.createElement('div');
+          fb.className = 'logo-fallback';
+          fb.innerHTML = isHero
+            ? `<span style="font-size:2.6rem;">ن</span><span style="font-family:Tajawal,sans-serif;font-size:0.78rem;letter-spacing:1.2px;margin-top:2px;">GALLERY NONA</span>`
+            : `<span style="font-size:1.35rem;">ن</span>`;
+          containerEl.appendChild(fb);
+        }
+      }, { once: true });
+    }
+
+    // =========================================================
+    // رسم التبويبات renderTabs()
+    // =========================================================
+    function renderTabs() {
+      tabsEl.innerHTML = '';
+      CATEGORIES.forEach(cat => {
+        const count = getCategoryCount(cat.id);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `tab-btn${activeCategory === cat.id ? ' active' : ''}`;
+        btn.setAttribute('role', 'tab');
+        btn.setAttribute('aria-selected', activeCategory === cat.id ? 'true' : 'false');
+        btn.innerHTML = `
+          <span aria-hidden="true">${cat.icon}</span>
+          <span>${cat.label}</span>
+          <span class="tab-count">${count}</span>
+        `;
+        btn.addEventListener('click', () => {
+          if (activeCategory === cat.id) return;
+          activeCategory = cat.id;
+          renderTabs();
+          renderGallery();
+        });
+        tabsEl.appendChild(btn);
+      });
+    }
+
+    // =========================================================
+    // رسم المعرض renderGallery()
+    // =========================================================
+    function renderGallery() {
+      filteredProducts = activeCategory === 'all'
+        ? [...products]
+        : products.filter(p => p.category === activeCategory);
+
+      const currentCat = CATEGORY_MAP[activeCategory] || CATEGORIES[0];
+      metaEl.innerHTML = `
+        <span>القسم المعروض: <strong>${currentCat.label}</strong></span>
+        <span>عدد الأعمال: <strong>${filteredProducts.length}</strong> قطعة</span>
+      `;
+
+      gridEl.innerHTML = '';
+
+      if (filteredProducts.length === 0) {
+        gridEl.innerHTML = `<p style="grid-column:1/-1;text-align:center;color:var(--text-muted);padding:40px 0;">لا توجد قطع في هذا القسم حالياً.</p>`;
+        return;
+      }
+
+      const fragment = document.createDocumentFragment();
+
+      filteredProducts.forEach((product, idx) => {
+        const cat = CATEGORY_MAP[product.category] || { label: '', badgeClass: '' };
+        const card = document.createElement('article');
+        card.className = 'product-card';
+        card.style.animationDelay = `${Math.min(idx % 12, 8) * 0.04}s`;
+
+        // منطقة الصورة
+        const media = document.createElement('div');
+        media.className = 'card-media';
+        media.setAttribute('role', 'button');
+        media.setAttribute('tabindex', '0');
+        media.setAttribute('aria-label', `عرض ${product.title} بحجم كبير`);
+
+        const img = document.createElement('img');
+        img.src = product.image;
+        img.alt = product.title;
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        img.addEventListener('error', () => {
+          img.remove();
+          if (!media.querySelector('.card-media-placeholder')) {
+            media.insertBefore(createPlaceholderEl(product, false), media.firstChild);
+          }
+        }, { once: true });
+
+        const badge = document.createElement('span');
+        badge.className = `card-badge ${cat.badgeClass}`;
+        badge.textContent = cat.label;
+
+        const zoomHint = document.createElement('div');
+        zoomHint.className = 'zoom-hint';
+        zoomHint.innerHTML = `<span aria-hidden="true">🔍</span>`;
+
+        media.appendChild(img);
+        media.appendChild(badge);
+        media.appendChild(zoomHint);
+
+        media.addEventListener('click', () => openLightbox(idx));
+        media.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openLightbox(idx);
+          }
+        });
+
+        // تفاصيل الكارت
+        const body = document.createElement('div');
+        body.className = 'card-body';
+
+        const title = document.createElement('h3');
+        title.className = 'card-title';
+        title.textContent = product.title;
+
+        const desc = document.createElement('p');
+        desc.className = 'card-desc';
+        desc.textContent = product.desc;
+
+        const waBtn = document.createElement('a');
+        waBtn.className = 'card-action';
+        waBtn.href = buildWhatsAppUrl(product);
+        waBtn.target = '_blank';
+        waBtn.rel = 'noopener noreferrer';
+        waBtn.innerHTML = `
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.93 9.93 0 0 0-8.48 15.11L2 22l5.04-1.32A9.96 9.96 0 1 0 12.04 2zm5.82 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.15.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+          اطلبي عبر واتساب
+        `;
+
+        body.appendChild(title);
+        body.appendChild(desc);
+        body.appendChild(waBtn);
+
+        card.appendChild(media);
+        card.appendChild(body);
+        fragment.appendChild(card);
+      });
+
+      gridEl.appendChild(fragment);
+    }
+
+    // =========================================================
+    // نافذة التكبير Lightbox
+    // =========================================================
+    function updateLightboxContent() {
+      const product = filteredProducts[currentLightboxIndex];
+      if (!product) return;
+
+      const cat = CATEGORY_MAP[product.category] || { label: '' };
+
+      // إزالة الصورة أو البديل السابق وإعادة إنشاء عنصر الصورة
+      const oldImg = lightboxMediaWrapEl.querySelector('img');
+      if (oldImg) oldImg.remove();
+      const oldPh = lightboxMediaWrapEl.querySelector('.card-media-placeholder');
+      if (oldPh) oldPh.remove();
+
+      const img = document.createElement('img');
+      img.id = 'lightboxImg';
+      img.src = product.image;
+      img.alt = product.title;
+      img.addEventListener('error', () => {
+        img.remove();
+        if (!lightboxMediaWrapEl.querySelector('.card-media-placeholder')) {
+          lightboxMediaWrapEl.insertBefore(createPlaceholderEl(product, true), lightboxPrevEl);
+        }
+      }, { once: true });
+
+      lightboxMediaWrapEl.insertBefore(img, lightboxPrevEl);
+
+      lightboxCounterEl.textContent = `${currentLightboxIndex + 1} / ${filteredProducts.length}`;
+      lightboxBadgeEl.textContent = cat.label;
+      lightboxTitleEl.textContent = product.title;
+      lightboxDescEl.textContent = product.desc;
+      lightboxWaBtnEl.href = buildWhatsAppUrl(product);
+
+      const showNav = filteredProducts.length > 1;
+      lightboxPrevEl.style.display = showNav ? 'flex' : 'none';
+      lightboxNextEl.style.display = showNav ? 'flex' : 'none';
+    }
+
+    function openLightbox(index) {
+      currentLightboxIndex = index;
+      updateLightboxContent();
+      lightboxEl.classList.add('open');
+      lightboxEl.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      lightboxCloseEl.focus();
+    }
+
+    function closeLightbox() {
+      lightboxEl.classList.remove('open');
+      lightboxEl.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    function stepLightbox(delta) {
+      if (filteredProducts.length <= 1) return;
+      currentLightboxIndex = (currentLightboxIndex + delta + filteredProducts.length) % filteredProducts.length;
+      updateLightboxContent();
+    }
+
+    lightboxCloseEl.addEventListener('click', closeLightbox);
+    lightboxPrevEl.addEventListener('click', () => stepLightbox(-1));
+    lightboxNextEl.addEventListener('click', () => stepLightbox(1));
+
+    lightboxEl.addEventListener('click', (e) => {
+      if (e.target === lightboxEl) closeLightbox();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!lightboxEl.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') stepLightbox(-1);
+      if (e.key === 'ArrowLeft') stepLightbox(1);
+    });
+
+    // دعم السحب (Swipe) على الموبايل داخل الـ Lightbox
+    let touchStartX = 0;
+    lightboxMediaWrapEl.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+    lightboxMediaWrapEl.addEventListener('touchend', (e) => {
+      const diff = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(diff) > 45) {
+        stepLightbox(diff > 0 ? -1 : 1);
+      }
+    }, { passive: true });
+
+    // تأثير ظل الـ Header عند التمرير
+    window.addEventListener('scroll', () => {
+      headerEl.classList.toggle('scrolled', window.scrollY > 12);
+    }, { passive: true });
+
+    // =========================================================
+    // التهيئة الأولية
+    // =========================================================
+    applyLogoFallback(document.getElementById('headerLogoWrap'), document.getElementById('headerLogoImg'), false);
+    applyLogoFallback(document.getElementById('heroLogoWrap'), document.getElementById('heroLogoImg'), true);
+
+    renderTabs();
+    renderGallery();
+  </script>
+</body>
+</html>
